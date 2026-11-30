@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T23:05:05.231Z",
+  "fetchedAt": "2026-11-30T23:05:04.764Z",
   "source": "저축은행중앙회 소비자포털",
   "products": [
     {
@@ -75,15 +75,6 @@
       "payout": "수시지급"
     },
     {
-      "bank": "고려",
-      "product": "보고파플러스 파킹통장",
-      "baseRate": 3.1,
-      "maxRate": 3.4,
-      "maxRateCondition": "제한없음",
-      "disclosedAt": "20260729",
-      "payout": "수시지급"
-    },
-    {
       "bank": "한화",
       "product": "Mymo 파킹통장",
       "baseRate": 0.1,
@@ -99,6 +90,15 @@
       "maxRate": 3.3,
       "maxRateCondition": "100,000,000원 초과",
       "disclosedAt": "20260929",
+      "payout": "수시지급"
+    },
+    {
+      "bank": "고려",
+      "product": "보고파플러스 파킹통장",
+      "baseRate": 3,
+      "maxRate": 3.3,
+      "maxRateCondition": "제한없음",
+      "disclosedAt": "20261130",
       "payout": "수시지급"
     },
     {
@@ -264,15 +264,6 @@
       "payout": "월지급"
     },
     {
-      "bank": "고려",
-      "product": "보고파플러스 파킹통장",
-      "baseRate": 3.1,
-      "maxRate": 3.4,
-      "maxRateCondition": "제한없음",
-      "disclosedAt": "20260729",
-      "payout": "월지급"
-    },
-    {
       "bank": "DB",
       "product": "M-DreamBig 보통예금",
       "baseRate": 0.5,
@@ -333,6 +324,15 @@
       "maxRate": 7.7,
       "maxRateCondition": "2,000,000원 이하",
       "disclosedAt": "20261102",
+      "payout": "월지급"
+    },
+    {
+      "bank": "고려",
+      "product": "보고파플러스 파킹통장",
+      "baseRate": 3,
+      "maxRate": 3.3,
+      "maxRateCondition": "제한없음",
+      "disclosedAt": "20261130",
       "payout": "월지급"
     },
     {
@@ -1209,24 +1209,6 @@
       "payout": "분기지급"
     },
     {
-      "bank": "안국",
-      "product": "보통예금",
-      "baseRate": 0.2,
-      "maxRate": 0.2,
-      "maxRateCondition": "제한없음",
-      "disclosedAt": "20261126",
-      "payout": "분기지급"
-    },
-    {
-      "bank": "안국",
-      "product": "보통예금(비대면)",
-      "baseRate": 0.2,
-      "maxRate": 0.2,
-      "maxRateCondition": "제한없음",
-      "disclosedAt": "20261126",
-      "payout": "분기지급"
-    },
-    {
       "bank": "CK",
       "product": "보통예금",
       "baseRate": 0.1,
@@ -1341,24 +1323,6 @@
       "maxRate": 4,
       "maxRateCondition": "1,000,000원 이하",
       "disclosedAt": "20261105",
-      "payout": "분기지급"
-    },
-    {
-      "bank": "조은",
-      "product": "보통예금",
-      "baseRate": 0.5,
-      "maxRate": 0.5,
-      "maxRateCondition": "제한없음",
-      "disclosedAt": "20261116",
-      "payout": "분기지급"
-    },
-    {
-      "bank": "조은",
-      "product": "e-보통예금",
-      "baseRate": 1,
-      "maxRate": 1,
-      "maxRateCondition": "제한없음",
-      "disclosedAt": "20261116",
       "payout": "분기지급"
     },
     {
@@ -1512,6 +1476,42 @@
       "maxRate": 3.5,
       "maxRateCondition": "제한없음",
       "disclosedAt": "20261127",
+      "payout": "분기지급"
+    },
+    {
+      "bank": "안국",
+      "product": "보통예금",
+      "baseRate": 0.2,
+      "maxRate": 0.2,
+      "maxRateCondition": "제한없음",
+      "disclosedAt": "20261130",
+      "payout": "분기지급"
+    },
+    {
+      "bank": "안국",
+      "product": "보통예금(비대면)",
+      "baseRate": 0.2,
+      "maxRate": 0.2,
+      "maxRateCondition": "제한없음",
+      "disclosedAt": "20261130",
+      "payout": "분기지급"
+    },
+    {
+      "bank": "조은",
+      "product": "보통예금",
+      "baseRate": 0.5,
+      "maxRate": 0.5,
+      "maxRateCondition": "제한없음",
+      "disclosedAt": "20261130",
+      "payout": "분기지급"
+    },
+    {
+      "bank": "조은",
+      "product": "e-보통예금",
+      "baseRate": 1,
+      "maxRate": 1,
+      "maxRateCondition": "제한없음",
+      "disclosedAt": "20261130",
       "payout": "분기지급"
     }
   ]
