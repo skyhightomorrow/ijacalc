@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T23:05:05.367Z",
+  "builtAt": "2026-11-30T00:51:34.658Z",
   "finlifeFetchedAt": "2026-11-29T01:29:04.831Z",
   "finlifeDisclosureMonth": "202611",
   "parking": [
@@ -248,7 +248,7 @@
       "appIos": "1178872627",
       "group": "인터넷은행",
       "instant": true,
-      "asOf": "2026-11-23",
+      "asOf": "2026-11-30",
       "needsVerify": false,
       "tiers": [
         {
@@ -315,7 +315,7 @@
       "appIos": "1258016944",
       "group": "인터넷은행",
       "instant": true,
-      "asOf": "2026-11-23",
+      "asOf": "2026-11-30",
       "needsVerify": false,
       "tiers": [
         {
@@ -344,7 +344,7 @@
       "appIos": "839333328",
       "group": "인터넷은행",
       "instant": true,
-      "asOf": "2026-11-23",
+      "asOf": "2026-11-30",
       "needsVerify": false,
       "tiers": [
         {
@@ -373,7 +373,7 @@
       "appIos": "839333328",
       "group": "인터넷은행",
       "instant": true,
-      "asOf": "2026-11-23",
+      "asOf": "2026-11-30",
       "needsVerify": false,
       "tiers": [
         {
