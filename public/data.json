@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T09:28:38.645Z",
+  "builtAt": "2026-12-01T23:05:05.980Z",
   "finlifeFetchedAt": "2026-12-01T09:28:22.608Z",
   "finlifeDisclosureMonth": "202611",
   "parking": [
@@ -16,7 +16,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": true,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "conditionFree": false,
       "conditions": "기본금리가 5천만원 이하분은 연 2.90%, 초과분은 연 2.40%이고, 여기에 우대금리가 항목당 0.10%p씩 최대 0.30%p 붙어 최고 3.20%가 됩니다. 우대 조건은 ①예가람 첫 거래 고객 ②당행 대출·적금 자동이체를 이 통장으로 등록 ③체크카드 월 10만원 이상 결제입니다.",
@@ -39,7 +39,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": true,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -55,7 +55,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": true,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -71,7 +71,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": true,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -87,7 +87,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": true,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "conditionFree": false,
       "conditions": "금액 구간별 차등 없이 기본금리 연 3.10%가 적용되고, 우대금리가 항목당 0.10%p씩 최대 0.30%p 붙어 최고 3.40%가 됩니다. 우대 조건은 ①고려저축은행 첫 거래 고객 ②당행 대출·적금 자동이체를 이 통장으로 등록 ③체크카드 월 10만원 이상 결제입니다.",
@@ -110,7 +110,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": true,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -126,7 +126,7 @@
       "appIos": "1460544457",
       "group": "저축은행",
       "instant": true,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -142,7 +142,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": true,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -176,7 +176,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": true,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -210,7 +210,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": true,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -281,7 +281,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": true,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -402,7 +402,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": true,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -418,7 +418,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -434,46 +434,13 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "conditionFree": false,
       "conditions": "최고금리를 받으려면 4대페이(네이버·카카오·페이코·토스) 중 한 곳 이상에 계좌를 등록하거나 카드 결제계좌로 등록하고(+1.8%p), 마케팅 활용에 동의(+0.2%p)해야 합니다. 우대금리는 5천만원 이하분에만 적용됩니다.",
       "tierSource": {
         "url": "https://m.oksavingsbank.com/product/withdraw/free.jsp",
         "name": "OK저축은행 공식",
-        "verified": "2026-07-28"
-      }
-    },
-    {
-      "bank": "대신저축은행",
-      "product": "대신 더더더파킹",
-      "baseRate": 2,
-      "maxRate": 6,
-      "maxRateCondition": "2,000,000원 이하",
-      "payout": "월지급",
-      "timing": "",
-      "linkUrl": "https://search.naver.com/search.naver?query=%EB%8C%80%EC%8B%A0%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89%20%EB%8C%80%EC%8B%A0%20%EB%8D%94%EB%8D%94%EB%8D%94%ED%8C%8C%ED%82%B9",
-      "appAndroid": null,
-      "appIos": null,
-      "group": "저축은행",
-      "instant": false,
-      "asOf": "2026-11-30",
-      "needsVerify": false,
-      "tiers": [
-        {
-          "upto": 2000000,
-          "rate": 6
-        },
-        {
-          "upto": null,
-          "rate": 2
-        }
-      ],
-      "conditionFree": false,
-      "conditions": "기본금리 연 2.0%에 마케팅 활용 동의 +2.0%p, 첫 거래 고객 +2.0%p가 붙어 최고 6.0%가 됩니다. 첫거래 우대는 가입일로부터 1년간만 적용되고, 기존 고객은 마케팅 동의분만 받아 최고 4.0%입니다. 우대금리는 200만원 이하분에만 적용됩니다.",
-      "tierSource": {
-        "url": "https://www.hankyung.com/article/202607018315P",
-        "name": "한국경제 (2026-07-01)",
         "verified": "2026-07-28"
       }
     },
@@ -490,7 +457,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -535,7 +502,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "conditionFree": false,
       "conditions": "DB저축은행과 모바일로 처음 거래하는 신규 고객에게 우대금리가 적용됩니다(신규 +1.0%p, 마케팅 동의 +0.2%p). 만 19세 이상 개인, 1인 1계좌, 모바일뱅킹 전용입니다.",
@@ -558,7 +525,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -574,7 +541,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -590,7 +557,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -606,7 +573,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -622,7 +589,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "conditionFree": null,
       "conditions": "저축은행중앙회 공시 기준 기본 0.10%·최고 3.40%이며 300억원 이하 구간에 최고금리가 적용됩니다. 우대조건은 확인하지 못했습니다.",
@@ -646,7 +613,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -662,7 +629,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "conditionFree": false,
       "conditions": "기본금리가 5천만원 이하분은 연 2.90%, 초과분은 연 2.40%이고, 여기에 우대금리가 항목당 0.10%p씩 최대 0.30%p 붙어 최고 3.20%가 됩니다. 우대 조건은 ①예가람 첫 거래 고객 ②당행 대출·적금 자동이체를 이 통장으로 등록 ③체크카드 월 10만원 이상 결제입니다.",
@@ -685,7 +652,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "conditionFree": null,
       "conditions": "공시 기준 금리 범위는 연 0.20~3.30%이며, 500억원 이하 구간에 최고금리가 적용됩니다. 구간 경계와 우대조건은 확인하지 못했습니다.",
@@ -709,7 +676,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -725,7 +692,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -741,7 +708,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -757,7 +724,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -773,7 +740,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -789,7 +756,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "conditionFree": false,
       "conditions": "기본금리는 연 0.8%이고, 우대조건 4개를 모두 채워야 최고금리가 됩니다. ①100만원 이상 급여·생활비 이체 +0.5%p ②이 예금을 연결한 CMS·지로 자동납부 1건 이상 +0.5%p ③연결 간편결제(토스·카카오페이·페이코·네이버페이) 또는 체크카드 실적 10만원 이상 +1.3%p ④마케팅 동의·멤버십 가입 +0.2%p. 우대이율은 조건을 채운 달의 <b>다음 달</b>부터 붙습니다.",
@@ -813,39 +780,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
-      "needsVerify": false
-    },
-    {
-      "bank": "DB저축은행",
-      "product": "M-DreamBig 보통예금",
-      "baseRate": 0.5,
-      "maxRate": 3.3,
-      "maxRateCondition": "100,000,000원 이하",
-      "payout": "월지급",
-      "timing": "",
-      "linkUrl": "https://search.naver.com/search.naver?query=DB%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89%20M-DreamBig%20%EB%B3%B4%ED%86%B5%EC%98%88%EA%B8%88",
-      "appAndroid": null,
-      "appIos": null,
-      "group": "저축은행",
-      "instant": false,
-      "asOf": "2026-11-30",
-      "needsVerify": false
-    },
-    {
-      "bank": "DB저축은행",
-      "product": "DreamBig 보통예금",
-      "baseRate": 0.5,
-      "maxRate": 3.3,
-      "maxRateCondition": "100,000,000원 이하",
-      "payout": "월지급",
-      "timing": "",
-      "linkUrl": "https://search.naver.com/search.naver?query=DB%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89%20DreamBig%20%EB%B3%B4%ED%86%B5%EC%98%88%EA%B8%88",
-      "appAndroid": null,
-      "appIos": null,
-      "group": "저축은행",
-      "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -861,7 +796,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "conditionFree": false,
       "conditions": "금액 구간별 차등 없이 기본금리 연 3.10%가 적용되고, 우대금리가 항목당 0.10%p씩 최대 0.30%p 붙어 최고 3.40%가 됩니다. 우대 조건은 ①고려저축은행 첫 거래 고객 ②당행 대출·적금 자동이체를 이 통장으로 등록 ③체크카드 월 10만원 이상 결제입니다.",
@@ -870,6 +805,38 @@
         "name": "고려저축은행 공식 상품페이지",
         "verified": "2026-07-28"
       }
+    },
+    {
+      "bank": "DB저축은행",
+      "product": "M-DreamBig 보통예금",
+      "baseRate": 0.5,
+      "maxRate": 3.3,
+      "maxRateCondition": "200,000,000원 이하",
+      "payout": "월지급",
+      "timing": "",
+      "linkUrl": "https://search.naver.com/search.naver?query=DB%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89%20M-DreamBig%20%EB%B3%B4%ED%86%B5%EC%98%88%EA%B8%88",
+      "appAndroid": null,
+      "appIos": null,
+      "group": "저축은행",
+      "instant": false,
+      "asOf": "2026-12-01",
+      "needsVerify": false
+    },
+    {
+      "bank": "DB저축은행",
+      "product": "DreamBig 보통예금",
+      "baseRate": 0.5,
+      "maxRate": 3.3,
+      "maxRateCondition": "200,000,000원 이하",
+      "payout": "월지급",
+      "timing": "",
+      "linkUrl": "https://search.naver.com/search.naver?query=DB%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89%20DreamBig%20%EB%B3%B4%ED%86%B5%EC%98%88%EA%B8%88",
+      "appAndroid": null,
+      "appIos": null,
+      "group": "저축은행",
+      "instant": false,
+      "asOf": "2026-12-01",
+      "needsVerify": false
     },
     {
       "bank": "애큐온저축은행",
@@ -884,7 +851,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "conditionFree": false,
       "conditions": "금액 구간별 차등 없이 기본금리 연 3.10%가 적용되고, 우대금리 0.20%p가 붙어 최고 3.30%가 됩니다. 우대 조건은 ①모바일뱅킹으로 신규 가입 +0.1%p ②애큐온멤버십플러스 가입 +0.1%p이며, 모바일 전용 상품이라 ①은 사실상 자동 충족됩니다.",
@@ -907,7 +874,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -923,7 +890,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -939,7 +906,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -955,7 +922,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -971,7 +938,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -987,7 +954,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -1024,7 +991,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -1057,7 +1024,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -1090,7 +1057,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -1124,7 +1091,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1140,7 +1107,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1156,7 +1123,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1172,7 +1139,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1188,7 +1155,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1204,7 +1171,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -1238,7 +1205,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1254,7 +1221,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1270,7 +1237,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "conditionFree": null,
       "conditions": "구간금리와 우대조건을 확인하지 못했습니다.",
@@ -1294,7 +1261,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1310,7 +1277,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1326,7 +1293,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1342,7 +1309,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -1376,7 +1343,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1392,7 +1359,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1408,7 +1375,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -1446,7 +1413,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1462,7 +1429,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1478,7 +1445,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1494,7 +1461,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -1528,7 +1495,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1544,7 +1511,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1560,7 +1527,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1576,7 +1543,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1592,7 +1559,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1608,7 +1575,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1624,7 +1591,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1640,7 +1607,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1656,7 +1623,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -1690,7 +1657,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1706,7 +1673,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1722,7 +1689,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -1752,7 +1719,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "tiers": [
         {
@@ -1782,7 +1749,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1798,7 +1765,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1814,7 +1781,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1830,7 +1797,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1846,7 +1813,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1862,7 +1829,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1878,7 +1845,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1894,7 +1861,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1910,7 +1877,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false,
       "disclosedMaxRate": 3,
       "belowDisclosedReason": "공시 최고 3.0%는 '예금거래기간 3년 이상 + 직전 2년 평균잔액 10억원 이상'인 고객에게만 적용된다. 일반 개인 예금자는 도달할 수 없어, 실수령 기준 비교가 왜곡되지 않도록 실질 금리 1.0%로 순위를 매긴다.",
@@ -1942,7 +1909,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1958,7 +1925,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1974,7 +1941,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -1990,7 +1957,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2006,7 +1973,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2022,7 +1989,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2038,7 +2005,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2054,7 +2021,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2070,7 +2037,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2086,7 +2053,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2102,7 +2069,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2118,7 +2085,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2134,7 +2101,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2150,7 +2117,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2166,7 +2133,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2182,7 +2149,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2198,7 +2165,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2214,7 +2181,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2230,7 +2197,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2246,7 +2213,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2262,7 +2229,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2278,7 +2245,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2294,7 +2261,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2310,7 +2277,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2326,7 +2293,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2342,7 +2309,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2358,7 +2325,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2374,7 +2341,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2390,7 +2357,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2406,7 +2373,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2422,7 +2389,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2438,7 +2405,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2454,7 +2421,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2470,7 +2437,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2486,7 +2453,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2502,7 +2469,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2518,7 +2485,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2534,7 +2501,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2550,7 +2517,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2566,7 +2533,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2582,7 +2549,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2598,7 +2565,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2614,7 +2581,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2630,7 +2597,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2646,7 +2613,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2662,7 +2629,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2678,7 +2645,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2694,7 +2661,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2710,7 +2677,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2726,7 +2693,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2742,7 +2709,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2758,7 +2725,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2774,7 +2741,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2790,7 +2757,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2806,7 +2773,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2822,7 +2789,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2838,7 +2805,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2854,7 +2821,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2870,7 +2837,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2886,7 +2853,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2902,7 +2869,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2918,7 +2885,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2934,7 +2901,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2950,7 +2917,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2966,7 +2933,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2982,7 +2949,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -2998,7 +2965,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3014,7 +2981,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3030,7 +2997,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3046,7 +3013,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3062,7 +3029,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3078,7 +3045,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3094,7 +3061,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3110,7 +3077,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3126,7 +3093,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3142,7 +3109,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3158,7 +3125,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3174,7 +3141,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3190,7 +3157,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3206,7 +3173,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     },
     {
@@ -3222,7 +3189,7 @@
       "appIos": null,
       "group": "저축은행",
       "instant": false,
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "needsVerify": false
     }
   ],

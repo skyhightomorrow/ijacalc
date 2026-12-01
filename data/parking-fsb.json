@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T23:05:04.764Z",
+  "fetchedAt": "2026-12-01T23:05:05.860Z",
   "source": "저축은행중앙회 소비자포털",
   "products": [
     {
@@ -201,15 +201,6 @@
       "payout": "월지급"
     },
     {
-      "bank": "대신",
-      "product": "대신 더더더파킹",
-      "baseRate": 2,
-      "maxRate": 6,
-      "maxRateCondition": "2,000,000원 이하",
-      "disclosedAt": "20260701",
-      "payout": "월지급"
-    },
-    {
       "bank": "다올",
       "product": "Fi 쌈짓돈Ⅲ 통장",
       "baseRate": 2.5,
@@ -260,24 +251,6 @@
       "baseRate": 0.1,
       "maxRate": 3.4,
       "maxRateCondition": "200,000,000원 이하",
-      "disclosedAt": "20261019",
-      "payout": "월지급"
-    },
-    {
-      "bank": "DB",
-      "product": "M-DreamBig 보통예금",
-      "baseRate": 0.5,
-      "maxRate": 3.3,
-      "maxRateCondition": "100,000,000원 이하",
-      "disclosedAt": "20261019",
-      "payout": "월지급"
-    },
-    {
-      "bank": "DB",
-      "product": "DreamBig 보통예금",
-      "baseRate": 0.5,
-      "maxRate": 3.3,
-      "maxRateCondition": "100,000,000원 이하",
       "disclosedAt": "20261019",
       "payout": "월지급"
     },
@@ -333,6 +306,24 @@
       "maxRate": 3.3,
       "maxRateCondition": "제한없음",
       "disclosedAt": "20261130",
+      "payout": "월지급"
+    },
+    {
+      "bank": "DB",
+      "product": "M-DreamBig 보통예금",
+      "baseRate": 0.5,
+      "maxRate": 3.3,
+      "maxRateCondition": "200,000,000원 이하",
+      "disclosedAt": "20261201",
+      "payout": "월지급"
+    },
+    {
+      "bank": "DB",
+      "product": "DreamBig 보통예금",
+      "baseRate": 0.5,
+      "maxRate": 3.3,
+      "maxRateCondition": "200,000,000원 이하",
+      "disclosedAt": "20261201",
       "payout": "월지급"
     },
     {
