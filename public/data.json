@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-11-30T23:05:04.881Z",
-  "finlifeFetchedAt": "2026-11-30T02:05:23.315Z",
+  "builtAt": "2026-12-01T09:28:38.645Z",
+  "finlifeFetchedAt": "2026-12-01T09:28:22.608Z",
   "finlifeDisclosureMonth": "202611",
   "parking": [
     {
@@ -3226,8 +3226,111 @@
       "needsVerify": false
     }
   ],
-  "newProducts": [],
+  "newProducts": [
+    {
+      "bank": "솔브레인저축은행",
+      "product": "회전정기예금",
+      "kind": "deposit",
+      "group": "저축은행",
+      "disclosureStart": "20261201",
+      "maxRate": 4.1
+    },
+    {
+      "bank": "솔브레인저축은행",
+      "product": "e-회전정기예금",
+      "kind": "deposit",
+      "group": "저축은행",
+      "disclosureStart": "20261201",
+      "maxRate": 4.05
+    },
+    {
+      "bank": "솔브레인저축은행",
+      "product": "회전정기예금(비대면)",
+      "kind": "deposit",
+      "group": "저축은행",
+      "disclosureStart": "20261201",
+      "maxRate": 4.05
+    }
+  ],
   "topDeposits": [
+    {
+      "bank": "HB저축은행",
+      "product": "e-회전정기예금",
+      "group": "저축은행",
+      "baseRate": 4.32,
+      "maxRate": 4.32,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷",
+      "specialCondition": "해당사항없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
+    {
+      "bank": "HB저축은행",
+      "product": "스마트회전정기예금",
+      "group": "저축은행",
+      "baseRate": 4.32,
+      "maxRate": 4.32,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "스마트폰",
+      "specialCondition": "해당사항없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
+    {
+      "bank": "안국저축은행",
+      "product": "e-회전식정기예금",
+      "group": "저축은행",
+      "baseRate": 4.32,
+      "maxRate": 4.32,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷,스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
+    {
+      "bank": "안국저축은행",
+      "product": "회전식정기예금(비대면)",
+      "group": "저축은행",
+      "baseRate": 4.32,
+      "maxRate": 4.32,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
+    {
+      "bank": "HB저축은행",
+      "product": "e-정기예금",
+      "group": "저축은행",
+      "baseRate": 4.31,
+      "maxRate": 4.31,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷",
+      "specialCondition": "해당사항없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
+    {
+      "bank": "HB저축은행",
+      "product": "스마트정기예금",
+      "group": "저축은행",
+      "baseRate": 4.31,
+      "maxRate": 4.31,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "스마트폰",
+      "specialCondition": "해당사항없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
     {
       "bank": "애큐온저축은행",
       "product": "처음만난예금(모바일전용)",
@@ -3338,84 +3441,6 @@
       "group": "저축은행",
       "baseRate": 4.28,
       "maxRate": 4.28,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": null,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "참저축은행",
-      "product": "비대면정기예금",
-      "group": "저축은행",
-      "baseRate": 4.28,
-      "maxRate": 4.28,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": 100000000,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "애큐온저축은행",
-      "product": "다시만난예금(모바일전용)",
-      "group": "저축은행",
-      "baseRate": 3.9,
-      "maxRate": 4.25,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "최고우대금리 : 0.35%\n- 다시 거래하는 고객 우대(6개월 이상 정기예금 미보유 : 0.25%\n(고시금리 미포함)\n- 다시 거래하는 고객 우대(12개월 이상 정기예금 미보유 : 0.35%\n(고시금리 미포함)",
-      "maxLimit": 30000000,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "키움예스저축은행",
-      "product": "e-회전yes정기예금(1년단위 변동금리상품) (인터넷뱅킹, 스마트뱅킹)",
-      "group": "저축은행",
-      "baseRate": 4.25,
-      "maxRate": 4.25,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
-      "specialCondition": "* 신규가입일 당시 영업점 및 인터넷 홈페이지에 고시한 기본이율 적용\n* 가입 후 매1년 회전주기 단위로 약정이율이 변동\n* 중도해지시 회전주기 충족분에는 약정이율, 잔여기간에는 중도해지이율 적용",
-      "maxLimit": null,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "키움예스저축은행",
-      "product": "SB톡톡 회전yes정기예금(1년단위 변동금리상품) (비대면)",
-      "group": "저축은행",
-      "baseRate": 4.25,
-      "maxRate": 4.25,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "* 신규가입일 당시 영업점 및 인터넷 홈페이지에 고시한 기본이율 적용\n* 가입 후 매1년 회전주기 단위로 약정이율이 변동\n* 중도해지시 회전주기 충족분에는 약정이율, 잔여기간에는 중도해지이율 적용",
-      "maxLimit": null,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "상상인저축은행",
-      "product": "뱅뱅뱅 회전정기예금",
-      "group": "저축은행",
-      "baseRate": 4.21,
-      "maxRate": 4.21,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": null,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "상상인저축은행",
-      "product": "회전E-정기예금",
-      "group": "저축은행",
-      "baseRate": 4.21,
-      "maxRate": 4.21,
       "rateType": "단리",
       "reserveType": null,
       "joinWay": "인터넷,스마트폰",
