@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-01T23:05:05.980Z",
-  "finlifeFetchedAt": "2026-12-01T09:28:22.608Z",
+  "builtAt": "2026-12-02T16:18:40.641Z",
+  "finlifeFetchedAt": "2026-12-02T16:18:26.834Z",
   "finlifeDisclosureMonth": "202611",
   "parking": [
     {
@@ -3193,32 +3193,7 @@
       "needsVerify": false
     }
   ],
-  "newProducts": [
-    {
-      "bank": "솔브레인저축은행",
-      "product": "회전정기예금",
-      "kind": "deposit",
-      "group": "저축은행",
-      "disclosureStart": "20261201",
-      "maxRate": 4.1
-    },
-    {
-      "bank": "솔브레인저축은행",
-      "product": "e-회전정기예금",
-      "kind": "deposit",
-      "group": "저축은행",
-      "disclosureStart": "20261201",
-      "maxRate": 4.05
-    },
-    {
-      "bank": "솔브레인저축은행",
-      "product": "회전정기예금(비대면)",
-      "kind": "deposit",
-      "group": "저축은행",
-      "disclosureStart": "20261201",
-      "maxRate": 4.05
-    }
-  ],
+  "newProducts": [],
   "topDeposits": [
     {
       "bank": "HB저축은행",
