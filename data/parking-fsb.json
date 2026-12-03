@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T23:05:04.904Z",
+  "fetchedAt": "2026-12-03T23:05:05.395Z",
   "source": "저축은행중앙회 소비자포털",
   "products": [
     {
@@ -1200,30 +1200,12 @@
       "payout": "분기지급"
     },
     {
-      "bank": "CK",
-      "product": "보통예금",
-      "baseRate": 0.1,
-      "maxRate": 0.1,
-      "maxRateCondition": "제한없음",
-      "disclosedAt": "20261127",
-      "payout": "분기지급"
-    },
-    {
       "bank": "예가람",
       "product": "모임통장",
       "baseRate": 0.2,
       "maxRate": 2.6,
       "maxRateCondition": "100,000,000원 이하",
       "disclosedAt": "20260811",
-      "payout": "분기지급"
-    },
-    {
-      "bank": "CK",
-      "product": "모임통장_보통예금",
-      "baseRate": 2,
-      "maxRate": 2,
-      "maxRateCondition": "제한없음",
-      "disclosedAt": "20261127",
       "payout": "분기지급"
     },
     {
@@ -1503,6 +1485,24 @@
       "maxRate": 1,
       "maxRateCondition": "제한없음",
       "disclosedAt": "20261130",
+      "payout": "분기지급"
+    },
+    {
+      "bank": "CK",
+      "product": "보통예금",
+      "baseRate": 0.1,
+      "maxRate": 0.1,
+      "maxRateCondition": "제한없음",
+      "disclosedAt": "20261203",
+      "payout": "분기지급"
+    },
+    {
+      "bank": "CK",
+      "product": "모임통장_보통예금",
+      "baseRate": 2,
+      "maxRate": 2,
+      "maxRateCondition": "제한없음",
+      "disclosedAt": "20261203",
       "payout": "분기지급"
     }
   ]
