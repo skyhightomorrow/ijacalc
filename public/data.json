@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-02T23:05:05.029Z",
-  "finlifeFetchedAt": "2026-12-02T16:18:26.834Z",
+  "builtAt": "2026-12-03T20:38:21.496Z",
+  "finlifeFetchedAt": "2026-12-03T20:38:08.225Z",
   "finlifeDisclosureMonth": "202611",
   "parking": [
     {
@@ -3196,6 +3196,32 @@
   "newProducts": [],
   "topDeposits": [
     {
+      "bank": "머스트삼일저축은행",
+      "product": "e-정기예금",
+      "group": "저축은행",
+      "baseRate": 4.35,
+      "maxRate": 4.35,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
+    {
+      "bank": "머스트삼일저축은행",
+      "product": "비대면정기예금",
+      "group": "저축은행",
+      "baseRate": 4.35,
+      "maxRate": 4.35,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
+    {
       "bank": "HB저축은행",
       "product": "e-회전정기예금",
       "group": "저축은행",
@@ -3248,6 +3274,19 @@
       "disclosureMonth": "202611"
     },
     {
+      "bank": "CK저축은행",
+      "product": "정기예금(인터넷,모바일,비대면)",
+      "group": "저축은행",
+      "baseRate": 4.32,
+      "maxRate": 4.32,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷,스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": 1000000000,
+      "disclosureMonth": "202611"
+    },
+    {
       "bank": "HB저축은행",
       "product": "e-정기예금",
       "group": "저축은행",
@@ -3284,19 +3323,6 @@
       "joinWay": "스마트폰",
       "specialCondition": "최고우대금리 : 0.4%\n- 당행 정기예금 첫거래 고객 우대 : 0.3%\n(고시금리 포함)\n- 개인(신용)정보 마케팅(SMS)동의 유지 : 0.1%\n(고시금리 미포함)",
       "maxLimit": 50000000,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "CK저축은행",
-      "product": "정기예금(인터넷,모바일,비대면)",
-      "group": "저축은행",
-      "baseRate": 4.3,
-      "maxRate": 4.3,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": 1000000000,
       "disclosureMonth": "202611"
     },
     {
@@ -3362,32 +3388,6 @@
       "joinWay": "영업점",
       "specialCondition": "당행 보통예금(활동계좌) 보유 시 +0.1%p",
       "maxLimit": 10000000000,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "OK저축은행",
-      "product": "OK e-안심정기예금(변동금리)",
-      "group": "저축은행",
-      "baseRate": 4.3,
-      "maxRate": 4.3,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": 10000000000,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "참저축은행",
-      "product": "e-정기예금",
-      "group": "저축은행",
-      "baseRate": 4.28,
-      "maxRate": 4.28,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": null,
       "disclosureMonth": "202611"
     }
   ],
