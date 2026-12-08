@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-07T23:05:06.514Z",
-  "finlifeFetchedAt": "2026-12-07T01:58:03.626Z",
+  "builtAt": "2026-12-08T06:49:28.325Z",
+  "finlifeFetchedAt": "2026-12-08T06:49:13.359Z",
   "finlifeDisclosureMonth": "202611",
   "parking": [
     {
@@ -3209,45 +3209,6 @@
       "disclosureMonth": "202611"
     },
     {
-      "bank": "안국저축은행",
-      "product": "e-회전식정기예금",
-      "group": "저축은행",
-      "baseRate": 4.32,
-      "maxRate": 4.32,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": null,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "안국저축은행",
-      "product": "회전식정기예금(비대면)",
-      "group": "저축은행",
-      "baseRate": 4.32,
-      "maxRate": 4.32,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": null,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "CK저축은행",
-      "product": "정기예금(인터넷,모바일,비대면)",
-      "group": "저축은행",
-      "baseRate": 4.32,
-      "maxRate": 4.32,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": 1000000000,
-      "disclosureMonth": "202611"
-    },
-    {
       "bank": "애큐온저축은행",
       "product": "처음만난예금(모바일전용)",
       "group": "저축은행",
@@ -3339,6 +3300,19 @@
       "disclosureMonth": "202611"
     },
     {
+      "bank": "CK저축은행",
+      "product": "정기예금(인터넷,모바일,비대면)",
+      "group": "저축은행",
+      "baseRate": 4.28,
+      "maxRate": 4.28,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷,스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": 1000000000,
+      "disclosureMonth": "202611"
+    },
+    {
       "bank": "참저축은행",
       "product": "e-정기예금",
       "group": "저축은행",
@@ -3387,6 +3361,32 @@
       "reserveType": null,
       "joinWay": "스마트폰",
       "specialCondition": "해당사항없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
+    {
+      "bank": "바로저축은행",
+      "product": "스마트정기예금(인터넷)",
+      "group": "저축은행",
+      "baseRate": 4.26,
+      "maxRate": 4.26,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
+    {
+      "bank": "바로저축은행",
+      "product": "SB톡톡 정기예금(비대면)",
+      "group": "저축은행",
+      "baseRate": 4.26,
+      "maxRate": 4.26,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "스마트폰",
+      "specialCondition": "없음",
       "maxLimit": null,
       "disclosureMonth": "202611"
     }
