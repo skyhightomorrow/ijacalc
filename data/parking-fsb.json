@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T23:05:06.365Z",
+  "fetchedAt": "2026-12-08T23:05:26.690Z",
   "source": "저축은행중앙회 소비자포털",
   "products": [
     {
@@ -1389,12 +1389,48 @@
       "payout": "분기지급"
     },
     {
+      "bank": "CK",
+      "product": "보통예금",
+      "baseRate": 0.1,
+      "maxRate": 0.1,
+      "maxRateCondition": "제한없음",
+      "disclosedAt": "20261208",
+      "payout": "분기지급"
+    },
+    {
+      "bank": "CK",
+      "product": "모임통장_보통예금",
+      "baseRate": 2,
+      "maxRate": 2,
+      "maxRateCondition": "제한없음",
+      "disclosedAt": "20261208",
+      "payout": "분기지급"
+    },
+    {
       "bank": "HB",
       "product": "HB하루플러스통장",
       "baseRate": 3,
       "maxRate": 5,
       "maxRateCondition": "1,000,000원 이하",
       "disclosedAt": "20261127",
+      "payout": "분기지급"
+    },
+    {
+      "bank": "안국",
+      "product": "보통예금",
+      "baseRate": 0.2,
+      "maxRate": 0.2,
+      "maxRateCondition": "제한없음",
+      "disclosedAt": "20261208",
+      "payout": "분기지급"
+    },
+    {
+      "bank": "안국",
+      "product": "보통예금(비대면)",
+      "baseRate": 0.2,
+      "maxRate": 0.2,
+      "maxRateCondition": "제한없음",
+      "disclosedAt": "20261208",
       "payout": "분기지급"
     },
     {
@@ -1452,24 +1488,6 @@
       "payout": "분기지급"
     },
     {
-      "bank": "안국",
-      "product": "보통예금",
-      "baseRate": 0.2,
-      "maxRate": 0.2,
-      "maxRateCondition": "제한없음",
-      "disclosedAt": "20261130",
-      "payout": "분기지급"
-    },
-    {
-      "bank": "안국",
-      "product": "보통예금(비대면)",
-      "baseRate": 0.2,
-      "maxRate": 0.2,
-      "maxRateCondition": "제한없음",
-      "disclosedAt": "20261130",
-      "payout": "분기지급"
-    },
-    {
       "bank": "조은",
       "product": "보통예금",
       "baseRate": 0.5,
@@ -1485,24 +1503,6 @@
       "maxRate": 1,
       "maxRateCondition": "제한없음",
       "disclosedAt": "20261130",
-      "payout": "분기지급"
-    },
-    {
-      "bank": "CK",
-      "product": "보통예금",
-      "baseRate": 0.1,
-      "maxRate": 0.1,
-      "maxRateCondition": "제한없음",
-      "disclosedAt": "20261203",
-      "payout": "분기지급"
-    },
-    {
-      "bank": "CK",
-      "product": "모임통장_보통예금",
-      "baseRate": 2,
-      "maxRate": 2,
-      "maxRateCondition": "제한없음",
-      "disclosedAt": "20261203",
       "payout": "분기지급"
     }
   ]
