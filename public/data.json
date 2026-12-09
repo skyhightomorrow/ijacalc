@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-08T23:05:26.997Z",
-  "finlifeFetchedAt": "2026-12-08T06:49:13.359Z",
+  "builtAt": "2026-12-09T04:57:15.033Z",
+  "finlifeFetchedAt": "2026-12-09T04:57:01.129Z",
   "finlifeDisclosureMonth": "202611",
   "parking": [
     {
@@ -3222,6 +3222,58 @@
       "disclosureMonth": "202611"
     },
     {
+      "bank": "청주저축은행",
+      "product": "정기예금_본점",
+      "group": "저축은행",
+      "baseRate": 4.3,
+      "maxRate": 4.3,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "영업점",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
+    {
+      "bank": "청주저축은행",
+      "product": "E-정기예금",
+      "group": "저축은행",
+      "baseRate": 4.3,
+      "maxRate": 4.3,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷,스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
+    {
+      "bank": "청주저축은행",
+      "product": "펫팸정기예금_천안지점",
+      "group": "저축은행",
+      "baseRate": 4.3,
+      "maxRate": 4.3,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "영업점",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
+    {
+      "bank": "청주저축은행",
+      "product": "정기예금_천안지점",
+      "group": "저축은행",
+      "baseRate": 4.3,
+      "maxRate": 4.3,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "영업점",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202611"
+    },
+    {
       "bank": "참저축은행",
       "product": "e- 회전정기예금",
       "group": "저축은행",
@@ -3336,58 +3388,6 @@
       "joinWay": "스마트폰",
       "specialCondition": "없음",
       "maxLimit": 100000000,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "HB저축은행",
-      "product": "e-회전정기예금",
-      "group": "저축은행",
-      "baseRate": 4.26,
-      "maxRate": 4.26,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷",
-      "specialCondition": "해당사항없음",
-      "maxLimit": null,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "HB저축은행",
-      "product": "스마트회전정기예금",
-      "group": "저축은행",
-      "baseRate": 4.26,
-      "maxRate": 4.26,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "해당사항없음",
-      "maxLimit": null,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "바로저축은행",
-      "product": "스마트정기예금(인터넷)",
-      "group": "저축은행",
-      "baseRate": 4.26,
-      "maxRate": 4.26,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷",
-      "specialCondition": "없음",
-      "maxLimit": null,
-      "disclosureMonth": "202611"
-    },
-    {
-      "bank": "바로저축은행",
-      "product": "SB톡톡 정기예금(비대면)",
-      "group": "저축은행",
-      "baseRate": 4.26,
-      "maxRate": 4.26,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": null,
       "disclosureMonth": "202611"
     }
   ],
