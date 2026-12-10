@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T23:05:05.463Z",
+  "fetchedAt": "2026-12-10T23:05:05.482Z",
   "source": "저축은행중앙회 소비자포털",
   "products": [
     {
@@ -1281,15 +1281,6 @@
       "payout": "분기지급"
     },
     {
-      "bank": "우리금융",
-      "product": "첫번째저축예금",
-      "baseRate": 1.1,
-      "maxRate": 3.5,
-      "maxRateCondition": "200,000,000원 이하",
-      "disclosedAt": "20261118",
-      "payout": "분기지급"
-    },
-    {
       "bank": "BNK",
       "product": "삼삼한파킹통장",
       "baseRate": 1.2,
@@ -1440,6 +1431,15 @@
       "maxRate": 3.5,
       "maxRateCondition": "제한없음",
       "disclosedAt": "20261127",
+      "payout": "분기지급"
+    },
+    {
+      "bank": "우리금융",
+      "product": "첫번째저축예금",
+      "baseRate": 1.1,
+      "maxRate": 3.5,
+      "maxRateCondition": "200,000,000원 이하",
+      "disclosedAt": "20261210",
       "payout": "분기지급"
     },
     {
