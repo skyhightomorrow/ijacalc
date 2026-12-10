@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-09T23:05:05.587Z",
-  "finlifeFetchedAt": "2026-12-09T04:57:01.129Z",
+  "builtAt": "2026-12-10T08:57:12.096Z",
+  "finlifeFetchedAt": "2026-12-10T08:56:58.478Z",
   "finlifeDisclosureMonth": "202611",
   "parking": [
     {
@@ -3193,7 +3193,32 @@
       "needsVerify": false
     }
   ],
-  "newProducts": [],
+  "newProducts": [
+    {
+      "bank": "대명상호저축은행",
+      "product": "정기예금",
+      "kind": "deposit",
+      "group": "저축은행",
+      "disclosureStart": "20261209",
+      "maxRate": 3.8
+    },
+    {
+      "bank": "대명상호저축은행",
+      "product": "E-플러스 정기예금",
+      "kind": "deposit",
+      "group": "저축은행",
+      "disclosureStart": "20261209",
+      "maxRate": 3.5
+    },
+    {
+      "bank": "대명상호저축은행",
+      "product": "정기적금",
+      "kind": "saving",
+      "group": "저축은행",
+      "disclosureStart": "20261209",
+      "maxRate": 3.7
+    }
+  ],
   "topDeposits": [
     {
       "bank": "동양저축은행",
