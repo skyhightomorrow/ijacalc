@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-13T08:48:48.229Z",
+  "builtAt": "2026-12-14T00:47:58.661Z",
   "finlifeFetchedAt": "2026-12-13T08:48:33.225Z",
   "finlifeDisclosureMonth": "202611",
   "parking": [
@@ -112,6 +112,39 @@
       "instant": true,
       "asOf": "2026-12-10",
       "needsVerify": false
+    },
+    {
+      "bank": "카카오뱅크",
+      "product": "세이프박스",
+      "baseRate": 1.8,
+      "maxRate": 2.7,
+      "maxRateCondition": "100,000,000원 초과",
+      "payout": "수시지급",
+      "timing": "내일 앱에서 '이자 바로 받기'로 수령",
+      "linkUrl": "https://www.kakaobank.com/products/safeboxes",
+      "appAndroid": "com.kakaobank.channel",
+      "appIos": "1258016944",
+      "group": "인터넷은행",
+      "instant": true,
+      "asOf": "2026-12-14",
+      "needsVerify": false,
+      "tiers": [
+        {
+          "upto": 100000000,
+          "rate": 1.8
+        },
+        {
+          "upto": null,
+          "rate": 2.7
+        }
+      ],
+      "conditionFree": true,
+      "conditions": "우대조건 없이 적용됩니다. 1억원 이하분은 연 1.80%, 1억원을 넘는 금액에는 연 2.70%가 붙는 역구조이고 보관 한도는 없습니다(2026-12-10 개편).",
+      "tierSource": {
+        "url": "https://www.kakaobank.com/products/safeboxes",
+        "name": "카카오뱅크 공식 상품페이지",
+        "verified": "2026-12-14"
+      }
     },
     {
       "bank": "교보SBI저축은행",
@@ -248,7 +281,7 @@
       "appIos": "1178872627",
       "group": "인터넷은행",
       "instant": true,
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-14",
       "needsVerify": false,
       "tiers": [
         {
@@ -303,35 +336,6 @@
       }
     },
     {
-      "bank": "카카오뱅크",
-      "product": "세이프박스",
-      "baseRate": 1.8,
-      "maxRate": 1.8,
-      "maxRateCondition": "최대 1억원",
-      "payout": "수시지급",
-      "timing": "내일 앱에서 '이자 바로 받기'로 수령",
-      "linkUrl": "https://www.kakaobank.com/products/safeboxes",
-      "appAndroid": "com.kakaobank.channel",
-      "appIos": "1258016944",
-      "group": "인터넷은행",
-      "instant": true,
-      "asOf": "2026-12-07",
-      "needsVerify": false,
-      "tiers": [
-        {
-          "upto": null,
-          "rate": 1.8
-        }
-      ],
-      "conditionFree": true,
-      "conditions": "금액 구간별 차등 없이 전액 동일 금리입니다. 우대조건도 없습니다.",
-      "tierSource": {
-        "url": "https://www.kakaobank.com/products/safeboxes",
-        "name": "카카오뱅크 공식 상품페이지",
-        "verified": "2026-09-14"
-      }
-    },
-    {
       "bank": "토스뱅크",
       "product": "나눠모으기 통장",
       "baseRate": 1.4,
@@ -344,7 +348,7 @@
       "appIos": "839333328",
       "group": "인터넷은행",
       "instant": true,
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-14",
       "needsVerify": false,
       "tiers": [
         {
@@ -373,7 +377,7 @@
       "appIos": "839333328",
       "group": "인터넷은행",
       "instant": true,
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-14",
       "needsVerify": false,
       "tiers": [
         {

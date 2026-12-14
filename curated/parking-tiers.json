@@ -67,13 +67,17 @@
     "카카오뱅크|세이프박스": {
       "tiers": [
         {
-          "upto": null,
+          "upto": 100000000,
           "rate": 1.8
+        },
+        {
+          "upto": null,
+          "rate": 2.7
         }
       ],
       "conditionFree": true,
-      "conditions": "금액 구간별 차등 없이 전액 동일 금리입니다. 우대조건도 없습니다.",
-      "verified": "2026-09-14",
+      "conditions": "우대조건 없이 적용됩니다. 1억원 이하분은 연 1.80%, 1억원을 넘는 금액에는 연 2.70%가 붙는 역구조이고 보관 한도는 없습니다(2026-12-10 개편).",
+      "verified": "2026-12-14",
       "sourceUrl": "https://www.kakaobank.com/products/safeboxes",
       "sourceName": "카카오뱅크 공식 상품페이지"
     },
