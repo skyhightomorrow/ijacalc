@@ -43,7 +43,15 @@ jobs:
 
       - name: Collect data & build pages
         if: steps.guard.outputs.skip != 'true'
-        run: npm run daily
+        # 파킹 수집(저축은행중앙회)이 실패해도 금감원 예적금 갱신은 막지 않는다.
+        # 2026-12-14~21에 파킹 소스 차단 하나로 npm run daily 전체가 7일간 멈췄다.
+        # 파킹은 직전 수집본(상품별 기준일 표시)으로 빌드하고, 실패 알림은 맨 끝 단계가 낸다.
+        run: |
+          node scripts/fetch-finlife.js
+          if ! node scripts/fetch-parking.js; then
+            echo "PARKING_FAILED=true" >> "$GITHUB_ENV"
+          fi
+          npm run build
         env:
           FINLIFE_API_KEY: ${{ secrets.FINLIFE_API_KEY }}
           SITE_ORIGIN: https://ijacalc.com
@@ -56,3 +64,9 @@ jobs:
           git add -A
           git diff --cached --quiet || git commit -m "daily update $(TZ=Asia/Seoul date +%Y-%m-%d)"
           git push
+
+      - name: Fail if parking data is stale
+        if: env.PARKING_FAILED == 'true'
+        run: |
+          echo "::error::저축은행중앙회 파킹 수집 실패(직전 수집본 72시간 초과) — 나머지 갱신은 배포됨"
+          exit 1
