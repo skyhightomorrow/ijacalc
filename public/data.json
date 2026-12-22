@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-21T10:53:25.935Z",
-  "finlifeFetchedAt": "2026-12-21T10:53:13.466Z",
+  "builtAt": "2026-12-22T02:17:45.244Z",
+  "finlifeFetchedAt": "2026-12-22T02:17:28.064Z",
   "finlifeDisclosureMonth": "202612",
   "parking": [
     {
@@ -3197,40 +3197,7 @@
       "needsVerify": false
     }
   ],
-  "newProducts": [
-    {
-      "bank": "OSB저축은행",
-      "product": "개인신용대출",
-      "kind": "creditLoan",
-      "group": "저축은행",
-      "disclosureStart": "20261221",
-      "maxRate": null
-    },
-    {
-      "bank": "DH저축은행",
-      "product": "개인신용대출",
-      "kind": "creditLoan",
-      "group": "저축은행",
-      "disclosureStart": "20261221",
-      "maxRate": null
-    },
-    {
-      "bank": "평택저축은행",
-      "product": "개인신용대출",
-      "kind": "creditLoan",
-      "group": "저축은행",
-      "disclosureStart": "20261221",
-      "maxRate": null
-    },
-    {
-      "bank": "IBK저축은행",
-      "product": "개인신용대출",
-      "kind": "creditLoan",
-      "group": "저축은행",
-      "disclosureStart": "20261221",
-      "maxRate": null
-    }
-  ],
+  "newProducts": [],
   "topDeposits": [
     {
       "bank": "애큐온저축은행",
