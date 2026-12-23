@@ -1,14 +1,14 @@
 # 이자계산기 (ijacalc.com)
 
 오늘 넣으면 바로 이자 주는 파킹통장 비교 + 예금·적금·파킹 이자계산기.
-매일 금융감독원·저축은행중앙회 공시를 수집해 정적 페이지로 재생성한다.
+금융감독원 공시(매일)와 저축은행중앙회 엑셀(주 1회)을 모아 정적 페이지로 재생성한다.
 
 ## 구조
 
 ```
 scripts/
   fetch-finlife.js     금감원 금융상품한눈에 API 수집 (예금·적금·대출) + 신상품 diff
-  fetch-parking.js     저축은행중앙회 입출금자유예금 공시 스크래핑 (지급방식 태깅) + 신상품 diff
+  import-parking.py    저축은행중앙회 입출금자유예금 엑셀 → data/parking-fsb.json (미리보기 후 --apply)
   build-site-data.js   수집 데이터 → public/data.json
   build-pages.js       정적 HTML 전체 생성 (index, calculator, 상품 157+, sitemap)
 curated/

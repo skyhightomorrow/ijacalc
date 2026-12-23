@@ -93,6 +93,9 @@ const nameLink = (bank, product) =>
 const builtKST = new Date(new Date(DATA.builtAt).getTime() + 9 * 3600 * 1000); // KST 기준일 (Actions 러너는 UTC라 offset 필요)
 const updatedStr = `${builtKST.getUTCMonth() + 1}월 ${builtKST.getUTCDate()}일 업데이트`;
 const builtDateKST = `${builtKST.getUTCFullYear()}-${String(builtKST.getUTCMonth() + 1).padStart(2, "0")}-${String(builtKST.getUTCDate()).padStart(2, "0")}`; // YYYY-MM-DD (KST)
+// 저축은행 파킹통장은 엑셀을 주 1회 직접 받아 반영한다(2026-12-23~). «오늘 업데이트»로 오해하지 않게 기준일을 따로 보인다.
+const fsbAsOf = PARKING_LIST.filter(({ p }) => p.group === "저축은행").map(({ p }) => p.asOf || "").sort().pop() || "";
+const fsbStr = fsbAsOf ? `저축은행 파킹 금리 ${parseInt(fsbAsOf.slice(5, 7), 10)}월 ${parseInt(fsbAsOf.slice(8, 10), 10)}일 기준` : "";
 const dclsStr = DATA.finlifeDisclosureMonth
   ? `${DATA.finlifeDisclosureMonth.slice(0, 4)}년 ${parseInt(DATA.finlifeDisclosureMonth.slice(4), 10)}월 공시`
   : "";
@@ -193,7 +196,7 @@ function buildIndex() {
   const body = `
   <div class="hero">
     <h1>오늘 넣으면,<br><span class="em">오늘 이자</span> 받는 파킹통장</h1>
-    <p>매일 갱신되는 공시 데이터로, 지금 가장 유리한 파킹통장을 찾아드려요.</p>
+    <p>공시 데이터로 가장 유리한 파킹통장을 찾아드려요.${fsbStr ? ` <small>${fsbStr}</small>` : ""}</p>
   </div>
 
   <div class="calc">
@@ -251,7 +254,7 @@ function buildIndex() {
   </script>`;
 
   const title = "파킹통장 금리비교·이자계산기 — 오늘 넣으면 바로 이자 | ijacalc";
-  const desc = `오늘 넣으면 내일 이자 받는 파킹통장 비교 + 금액별 하루 세후 이자 계산기. 매일 자동 갱신.`;
+  const desc = `오늘 넣으면 내일 이자 받는 파킹통장 비교 + 금액별 하루 세후 이자 계산기. 공시 금리 기준.`;
   fs.writeFileSync(path.join(PUB, "index.html"), layout({ title, desc, canonicalPath: "/", body, active: "instant" }));
 }
 
@@ -331,7 +334,7 @@ function buildCalculator() {
 
   <p class="prose" id="calc-note"></p>
 
-  <h2 class="sec">지금 금리가 가장 높은 곳 <small>매일 갱신</small></h2>
+  <h2 class="sec">지금 금리가 가장 높은 곳 <small>${fsbStr}</small></h2>
   <div class="related">
     ${parkingLinks}
     ${depoLinks}
@@ -613,7 +616,7 @@ function buildProductPages() {
           : `<p class="prose">금액대가 달라져도 순위 변동이 ${ef.spread}계단으로 작아, 예치 금액에 관계없이 일정한 성적을 냅니다.</p>`;
 
       effSection = `
-  <h2 class="sec">광고 금리와 실제 붙는 금리 <small>${PARKING_LIST.length}개 상품 중 순위 · ${updatedStr}</small></h2>
+  <h2 class="sec">광고 금리와 실제 붙는 금리 <small>${PARKING_LIST.length}개 상품 중 순위 · ${fsbStr}</small></h2>
   <div class="tbl-wrap"><table>
     <tr><th>예치 금액</th><th class="r">실효금리</th><th class="r">실효 기준 순위</th></tr>
     ${amtRows}
@@ -678,15 +681,15 @@ function buildProductPages() {
         const first = series[0];
         const dir = (last.max || 0) < (first.max || 0) ? "인하" : "인상";
         histSection = `
-  <h2 class="sec">금리 변동 이력 <small>${fmtDateK(HISTORY.since)} 관측 시작 · 매일 자동 추적</small></h2>
+  <h2 class="sec">금리 변동 이력 <small>${fmtDateK(HISTORY.since)} 관측 시작 · 공시 기준 추적</small></h2>
   <div class="tbl-wrap"><table>
     <tr><th>날짜</th><th>구분</th><th class="r">최고금리</th><th class="r">기본금리</th></tr>
     ${rows}
   </table></div>
-  <p class="prose">관측 시작 이후 <b>${series.length - 1}회 변동(${dir})</b>이 있었습니다. 파킹통장 금리는 예고 없이 바뀌므로, 이 페이지는 매일 공시를 다시 확인해 변동을 기록합니다.</p>`;
+  <p class="prose">관측 시작 이후 <b>${series.length - 1}회 변동(${dir})</b>이 있었습니다. 파킹통장 금리는 예고 없이 바뀌므로, 이 페이지는 공시를 주기적으로 다시 확인해 변동을 기록합니다.</p>`;
       } else {
         histSection = `
-  <h2 class="sec">금리 변동 이력 <small>${fmtDateK(HISTORY.since)} 관측 시작 · 매일 자동 추적</small></h2>
+  <h2 class="sec">금리 변동 이력 <small>${fmtDateK(HISTORY.since)} 관측 시작 · 공시 기준 추적</small></h2>
   <p class="prose">${fmtDateK(HISTORY.since)} 관측 시작 이후 금리 변동이 없습니다 — 최고 연 ${p.maxRate?.toFixed(2)}%를 유지 중입니다. 금리가 바뀌면 이 표에 자동으로 기록됩니다.</p>`;
       }
     }
@@ -919,7 +922,7 @@ function buildParkingHub() {
   const body = `
   <div class="hero">
     <h1>파킹통장 <span class="em">전체 금리 목록</span></h1>
-    <p>저축은행·인터넷은행 파킹통장 ${PARKING_LIST.length}개를 은행별로 모았습니다 · ${updatedStr}</p>
+    <p>저축은행·인터넷은행 파킹통장 ${PARKING_LIST.length}개를 은행별로 모았습니다 · ${fsbStr}</p>
   </div>
 
   <div class="summary">
@@ -938,14 +941,14 @@ function buildParkingHub() {
   <h2 class="sec">은행으로 바로 찾기</h2>
   <div class="related">${bankIndex}</div>
 
-  <h2 class="sec">은행별 파킹통장 금리 <small>가나다순 · ${updatedStr}</small></h2>
+  <h2 class="sec">은행별 파킹통장 금리 <small>가나다순 · ${fsbStr}</small></h2>
   ${bankSections}`;
 
   fs.writeFileSync(
     path.join(PUB, "parking.html"),
     layout({
       title: `파킹통장 금리 전체 목록 ${PARKING_LIST.length}개 — 은행별 비교 | 이자계산기`,
-      desc: `저축은행·인터넷은행 파킹통장 ${PARKING_LIST.length}개 금리를 은행별로 정리했습니다. 최고 연 ${topRate.toFixed(2)}%, 수시지급 ${instantCount}개. 최고금리·기본금리·한도조건·이자 지급방식을 한 번에 비교하세요. 매일 공시 갱신.`,
+      desc: `저축은행·인터넷은행 파킹통장 ${PARKING_LIST.length}개 금리를 은행별로 정리했습니다. 최고 연 ${topRate.toFixed(2)}%, 수시지급 ${instantCount}개. 최고금리·기본금리·한도조건·이자 지급방식을 한 번에 비교하세요. 공시 기준.`,
       canonicalPath: "/parking",
       body,
       active: "parking",
@@ -1307,7 +1310,7 @@ function buildBankPages() {
   </div>
   ${badges}
   <div class="summary">${summaryRows}</div>
-  <p class="prose">${b.name}의 ${heroCounts} 금리를 금융감독원·저축은행중앙회 공시 기준으로 매일 갱신해 정리합니다. 표시 금리는 우대조건 충족 시 최고금리이며, 조건을 못 채우면 기본금리가 적용됩니다.</p>
+  <p class="prose">${b.name}의 ${heroCounts} 금리를 금융감독원·저축은행중앙회 공시 기준으로 정리합니다. 표시 금리는 우대조건 충족 시 최고금리이며, 조건을 못 채우면 기본금리가 적용됩니다.</p>
   ${parkingSection}
   ${depositSection}
   ${depositCalcSection}
@@ -1326,7 +1329,7 @@ function buildBankPages() {
       bd ? `예금 연 ${bd.rate.toFixed(2)}%` : "",
     ].filter(Boolean).join(" · ");
     const title = `${b.name} 금리 총정리${titleBits ? ` — ${titleBits}` : ""} | 이자계산기`;
-    const desc = `${b.name} ${heroCounts} 금리 한눈에 보기. ${bp ? `파킹통장 최고 ${bp.p.product} 연 ${bp.p.maxRate?.toFixed(2)}%` : ""}${bp && bd ? ", " : ""}${bd ? `정기예금 12개월 최고 연 ${bd.rate.toFixed(2)}%` : ""}. 공시 기준 매일 갱신, 우대조건·하루 이자 계산 포함.`;
+    const desc = `${b.name} ${heroCounts} 금리 한눈에 보기. ${bp ? `파킹통장 최고 ${bp.p.product} 연 ${bp.p.maxRate?.toFixed(2)}%` : ""}${bp && bd ? ", " : ""}${bd ? `정기예금 12개월 최고 연 ${bd.rate.toFixed(2)}%` : ""}. 공시 기준, 우대조건·하루 이자 계산 포함.`;
 
     fs.writeFileSync(
       path.join(dir, `${slug}.html`),
@@ -1381,7 +1384,7 @@ function buildBankPages() {
     path.join(PUB, "bank.html"),
     layout({
       title: `은행별 금리 총정리 — ${banks.length}개 금융회사 파킹통장·예금·적금 | 이자계산기`,
-      desc: `은행·저축은행·인터넷은행 ${banks.length}곳의 파킹통장·정기예금·적금·신용대출 금리를 은행 단위로 정리했습니다. 금융감독원·저축은행중앙회 공시 기준 매일 갱신.`,
+      desc: `은행·저축은행·인터넷은행 ${banks.length}곳의 파킹통장·정기예금·적금·신용대출 금리를 은행 단위로 정리했습니다. 금융감독원·저축은행중앙회 공시 기준.`,
       canonicalPath: "/bank",
       body: `
   <div class="hero">
@@ -1513,7 +1516,7 @@ function buildAmountPages() {
   <div class="crumb"><a href="../">홈</a> › <a href="../parking">파킹통장 전체 목록</a> › ${b.slug}</div>
   <div class="hero">
     <h1>파킹통장 <span class="em">${b.slug}</span> 넣으면 이자 얼마?</h1>
-    <p>${b.slug} 기준 실수령 이자 순위 · 파킹통장 ${PARKING_LIST.length}개 비교 · ${updatedStr}</p>
+    <p>${b.slug} 기준 실수령 이자 순위 · 파킹통장 ${PARKING_LIST.length}개 비교 · ${fsbStr}</p>
   </div>
 
   ${insight}
@@ -1828,16 +1831,16 @@ function buildListPages() {
       </div>${p.maxRate ? `<div class="right"><div class="daily" style="color:var(--blue)">최고 ${p.maxRate.toFixed(2)}%</div></div>` : ""}</div>`
         )
         .join("")
-    : `<div class="empty">아직 감지된 신규 상품이 없습니다.<br>매일 공시를 수집해서 새로 등장한 파킹통장·예적금이 생기면 이곳에 표시됩니다.</div>`;
+    : `<div class="empty">아직 감지된 신규 상품이 없습니다.<br>공시를 비교해서 새로 등장한 파킹통장·예적금이 생기면 이곳에 표시됩니다.</div>`;
 
   fs.writeFileSync(
     path.join(PUB, "new.html"),
     layout({
-      title: `새로 나온 파킹통장·예적금 신상품 — 매일 갱신 | 이자계산기`,
-      desc: `오늘 새로 공시된 파킹통장·예금·적금 신상품 모음. 금융감독원·저축은행중앙회 공시를 매일 비교해서 새 상품만 골라 보여드립니다.`,
+      title: `새로 나온 파킹통장·예적금 신상품 모음 | 이자계산기`,
+      desc: `새로 공시된 파킹통장·예금·적금 신상품 모음. 금융감독원·저축은행중앙회 공시를 직전 자료와 비교해서 새 상품만 골라 보여드립니다.`,
       canonicalPath: "/new",
       body: `
-  <div class="hero"><h1>새로 나온 <span class="em">파킹통장, 예적금</span></h1><p>어제까지 없던 상품만 골라서 · 매일 갱신</p></div>
+  <div class="hero"><h1>새로 나온 <span class="em">파킹통장, 예적금</span></h1><p>직전 공시에 없던 상품만 골라서</p></div>
   ${newBody}`,
       active: "new",
     })
@@ -1902,7 +1905,7 @@ function buildGuidePages() {
 
   <div style="margin:22px 0 4px; padding:14px 16px; border:1px solid var(--border); border-radius:10px; font-size:13.5px; color:var(--sub); line-height:1.8">
     작성 <b>Jason Jung (정 제이슨)</b> — 이자계산기(ijacalc.com) 운영자 · 1인 개발자<br>
-    금융 전문가가 아닌 개발자가 금융감독원·저축은행중앙회 공시 데이터를 근거로 작성했습니다. 본문 중 자동으로 만들어지는 표·순위는 매일 공시 기준으로 갱신되지만, <b>손으로 쓴 설명 속 금리·제도 수치는 발행일 기준</b>이라 그 뒤 바뀌었을 수 있습니다.
+    금융 전문가가 아닌 개발자가 금융감독원·저축은행중앙회 공시 데이터를 근거로 작성했습니다. 본문 중 자동으로 만들어지는 표·순위는 최신 수집 공시 기준으로 갱신되지만, <b>손으로 쓴 설명 속 금리·제도 수치는 발행일 기준</b>이라 그 뒤 바뀌었을 수 있습니다.
     <a href="../about">운영자 소개 →</a><br>
     발행 ${g.date} · 표·순위 데이터 갱신 ${builtDateKST}
   </div>
@@ -1968,7 +1971,7 @@ function buildInfoPages() {
       knowsAbout: [
         "파킹통장·예적금 금리 비교",
         "세후 이자 계산 (이자소득세 15.4%)",
-        "금융감독원·저축은행중앙회 공시 데이터 자동 수집",
+        "금융감독원·저축은행중앙회 공시 데이터 수집·검증",
       ],
       worksFor: { "@type": "Organization", name: "이자계산기 (ijacalc.com)", url: ORIGIN },
     },
@@ -1978,7 +1981,7 @@ function buildInfoPages() {
     path.join(PUB, "about.html"),
     layout({
       title: "사이트 소개 — 만든 사람, 데이터 검증 방식 | 이자계산기 (ijacalc.com)",
-      desc: "이자계산기(ijacalc.com)는 1인 개발자 Jason Jung이 만들고 운영합니다. 금융감독원·저축은행중앙회 공시를 매일 자동 수집해 세후 이자를 계산하는 과정과, 이 사이트가 일부러 하지 않는 것을 설명합니다.",
+      desc: "이자계산기(ijacalc.com)는 1인 개발자 Jason Jung이 만들고 운영합니다. 금융감독원·저축은행중앙회 공시를 모아 세후 이자를 계산하는 과정과, 이 사이트가 일부러 하지 않는 것을 설명합니다.",
       canonicalPath: "/about",
       extraHead: `<script type="application/ld+json">${JSON.stringify(aboutJsonLd)}</script>`,
       body: `
@@ -1997,7 +2000,7 @@ function buildInfoPages() {
     <p>파킹통장·예적금 금리는 수시로 바뀌는데, 검색하면 나오는 비교 글은 작성 시점의 금리가
     그대로 남아 있는 경우가 많았습니다. 그리고 대부분 세전 "최고금리"만 보여줄 뿐,
     실제로 통장에 들어오는 <b>세후 이자가 얼마인지</b>를 바로 알려주는 곳은 드물었습니다.</p>
-    <p style="margin-top:12px">그래서 사람이 옮겨 적는 대신 공시 원본에서 매일 자동으로 데이터를 받아오고,
+    <p style="margin-top:12px">그래서 기사나 블로그 대신 공시 원본에서 데이터를 받아오고,
     "오늘 돈을 넣으면 언제, 얼마의 이자를 받는지"를 세후 기준으로 바로 계산해주는 사이트를 직접 만들었습니다.
     2026년 7월에 첫 버전을 공개했습니다.</p>
 
@@ -2005,12 +2008,12 @@ function buildInfoPages() {
     <p>이 사이트가 내세울 수 있는 것은 정확성뿐이라서, 막연한 약속 대신 실제 운영 방식을 그대로 적습니다.</p>
     <ul style="margin:8px 0 0 20px; line-height:1.9">
       <li><b>출처는 공시 원본 두 곳입니다.</b> 금융감독원 금융상품통합비교공시 「금융상품한눈에」 오픈API(정기예금·적금·대출)와
-      저축은행중앙회 소비자포털(입출금자유예금·파킹통장) 공시에서 직접 받아옵니다.</li>
+      저축은행중앙회 소비자포털(입출금자유예금·파킹통장) 공시에서 직접 받습니다.</li>
       <li><b>손으로 옮기는 부분도 있습니다.</b> 공시에 없는 인터넷은행 파킹통장(토스뱅크·카카오뱅크·케이뱅크) 금리와,
       공시가 알려주지 않는 금액 구간별 금리·우대조건 설명은 각 회사 공식 페이지를 보고 직접 입력합니다.
       이 부분은 자동 수집보다 늦게 반영될 수 있어, 상품 페이지에 확인한 날짜를 따로 적습니다.</li>
-      <li><b>매일 새벽 5시 30분(KST)에 자동으로 수집·재생성됩니다.</b> 수집부터 계산, 페이지 생성까지 전 과정이
-      자동화되어 있어, 공시에서 받아오는 숫자에는 사람이 손으로 옮겨 적다가 생기는 오타가 끼어들지 않습니다.</li>
+      <li><b>예금·적금·대출은 매일, 저축은행 파킹통장은 주 1회를 목표로 갱신합니다.</b> 예금·적금·대출은 매일 새벽 자동으로 받아오고,
+      저축은행 파킹통장은 중앙회가 제공하는 엑셀 공시를 내려받아 프로그램으로 변환합니다. 두 경우 모두 숫자를 손으로 옮겨 적지 않습니다.</li>
       <li><b>페이지마다 기준일을 표시합니다.</b> 상단의 "○월 ○일 업데이트"와 상품별 금리 기준일로,
       지금 보고 있는 숫자가 언제 것인지 항상 확인할 수 있습니다.</li>
       <li><b>계산 기준은 하나로 통일되어 있습니다.</b> 모든 이자는 이자소득세 15.4%(소득세 14% + 지방소득세 1.4%)를
@@ -2055,7 +2058,7 @@ function buildInfoPages() {
     세후 이자를 계산해 보여주는 <b>개인 운영 정보 서비스</b>입니다. 금융감독원·저축은행중앙회·각 금융회사와 무관하며,
     금융상품을 판매·중개·자문하지 않고 금융회사와 직접 광고·제휴 계약을 맺거나 수수료를 받지 않습니다.
     운영을 위해 Google AdSense 광고가 표시될 수 있으며, 광고는 금리 순위와 계산에 영향을 주지 않습니다.</p>
-    <p style="margin-top:12px"><b>2. 데이터 기준.</b> 금리는 금융감독원 「금융상품한눈에」 오픈API와 저축은행중앙회 소비자포털 공시에서 매일 받아옵니다.
+    <p style="margin-top:12px"><b>2. 데이터 기준.</b> 금리는 금융감독원 「금융상품한눈에」 오픈API에서 매일 받고, 저축은행 파킹통장은 저축은행중앙회 소비자포털 공시를 주 1회를 목표로 반영합니다.
     공시에 없는 인터넷은행 파킹통장 금리와 금액 구간별 금리·우대조건은 각 회사 공식 페이지를 보고 직접 입력하며, 확인한 날짜를 상품 페이지에 적습니다.
     순위와 계산은 <b>우대조건을 모두 충족했을 때의 최고금리</b>를 기준으로 하므로, 실제로 받는 금리는 이보다 낮을 수 있습니다.</p>
     <p style="margin-top:12px"><b>3. 가입 전 확인.</b> 금리와 조건은 수시로 바뀝니다. 페이지에 표시된 기준일 이후의 변동은 반영되지 않았을 수 있으므로,
