@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-22T02:17:45.244Z",
-  "finlifeFetchedAt": "2026-12-22T02:17:28.064Z",
+  "builtAt": "2026-12-23T00:37:44.267Z",
+  "finlifeFetchedAt": "2026-12-23T00:37:26.928Z",
   "finlifeDisclosureMonth": "202612",
   "parking": [
     {
@@ -3200,19 +3200,6 @@
   "newProducts": [],
   "topDeposits": [
     {
-      "bank": "애큐온저축은행",
-      "product": "처음만난예금(모바일전용)",
-      "group": "저축은행",
-      "baseRate": 3.9,
-      "maxRate": 4.3,
-      "rateType": "복리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "최고우대금리 : 0.4%\n- 당행 정기예금 첫거래 고객 우대 : 0.3%\n(고시금리 포함)\n- 개인(신용)정보 마케팅(SMS)동의 유지 : 0.1%\n(고시금리 미포함)",
-      "maxLimit": 50000000,
-      "disclosureMonth": "202612"
-    },
-    {
       "bank": "한국스탠다드차타드은행",
       "product": "e-그린세이브예금",
       "group": "은행",
@@ -3223,32 +3210,6 @@
       "joinWay": "인터넷,스마트폰",
       "specialCondition": "1.SC제일은행 최초 거래 신규고객에 대하여 우대 이율을 제공함 (보너스이율0.2%)                     \n2.만기일에 아래의 조건을 모두 충족하는 경우에 보너스이율을 제공함\n-6~12개월제(만기일시지급식) 5천만원 이상 가입\n-만기일 기준 전전월 마지막 영업일에 수익증권(펀드)*을 3천만원 이상 보유 시\n(가입기간: 6개월~1년제/ 보너스이율:0.1% / 만기해약하는 경우에 한해 보너스이율을 적용함)",
       "maxLimit": 1000000000,
-      "disclosureMonth": "202612"
-    },
-    {
-      "bank": "애큐온저축은행",
-      "product": "다시만난예금(모바일전용)",
-      "group": "저축은행",
-      "baseRate": 3.9,
-      "maxRate": 4.25,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "최고우대금리 : 0.35%\n- 다시 거래하는 고객 우대(6개월 이상 정기예금 미보유 : 0.25%\n(고시금리 미포함)\n- 다시 거래하는 고객 우대(12개월 이상 정기예금 미보유 : 0.35%\n(고시금리 미포함)",
-      "maxLimit": 30000000,
-      "disclosureMonth": "202612"
-    },
-    {
-      "bank": "MS저축은행",
-      "product": "e-정기예금",
-      "group": "저축은행",
-      "baseRate": 4.25,
-      "maxRate": 4.25,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": null,
       "disclosureMonth": "202612"
     },
     {
@@ -3391,6 +3352,45 @@
       "reserveType": null,
       "joinWay": "인터넷,스마트폰",
       "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "참저축은행",
+      "product": "비대면 회전정기예금",
+      "group": "저축은행",
+      "baseRate": 4.21,
+      "maxRate": 4.21,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": 100000000,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "부산은행",
+      "product": "더(The) 특판 정기예금",
+      "group": "은행",
+      "baseRate": 2.1,
+      "maxRate": 4.2,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷,스마트폰",
+      "specialCondition": "* 우대이율 (최대 2.10%p)\n가. 모바일뱅킹 금융정보 및 혜택알림 동의 우대이율 : 0.10%p\n나. 신규고객 또는 정기예금 중도해지고객 우대이율 1.40%p\n다. 특판우대이율 : 0.60%",
+      "maxLimit": null,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "전북은행",
+      "product": "JB 123 정기예금\n (만기일시지급식)",
+      "group": "은행",
+      "baseRate": 3.6,
+      "maxRate": 4.2,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷,스마트폰",
+      "specialCondition": "자동재예치 우대이율\n1회차 0.1%,\n2회차 0.2%,\n3회차 0.3%\n\n(이벤트우대이율)\n2026.5.28~12.31 까지\n1)가입일직전 6개월 동안 당행 원화 정기예금 보유이력이 없는 경우 0.50%\n2.개인(신용)정보 수집/이용 동의한 경우(단, 상품서비스 안내수단 전체 동의한 경우에 한함) 0.10%",
       "maxLimit": null,
       "disclosureMonth": "202612"
     }
