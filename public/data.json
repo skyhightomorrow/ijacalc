@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-24T00:38:03.142Z",
-  "finlifeFetchedAt": "2026-12-24T00:37:55.398Z",
+  "builtAt": "2026-12-25T00:30:47.874Z",
+  "finlifeFetchedAt": "2026-12-25T00:30:39.335Z",
   "finlifeDisclosureMonth": "202612",
   "parking": [
     {
@@ -3226,32 +3226,6 @@
       "disclosureMonth": "202612"
     },
     {
-      "bank": "부림저축은행",
-      "product": "톡톡정기예금(비대면)",
-      "group": "저축은행",
-      "baseRate": 4.23,
-      "maxRate": 4.23,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": null,
-      "disclosureMonth": "202612"
-    },
-    {
-      "bank": "CK저축은행",
-      "product": "정기예금(인터넷,모바일,비대면)",
-      "group": "저축은행",
-      "baseRate": 4.22,
-      "maxRate": 4.22,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": 1000000000,
-      "disclosureMonth": "202612"
-    },
-    {
       "bank": "조흥저축은행",
       "product": "e-정기예금",
       "group": "저축은행",
@@ -3330,6 +3304,19 @@
       "disclosureMonth": "202612"
     },
     {
+      "bank": "CK저축은행",
+      "product": "정기예금(인터넷,모바일,비대면)",
+      "group": "저축은행",
+      "baseRate": 4.2,
+      "maxRate": 4.2,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷,스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": 1000000000,
+      "disclosureMonth": "202612"
+    },
+    {
       "bank": "청주저축은행",
       "product": "E-정기예금",
       "group": "저축은행",
@@ -3392,6 +3379,19 @@
       "joinWay": "인터넷,스마트폰",
       "specialCondition": "* 최대우대금리:1.05%\n1. 첫거래우대 : 1.0% (신규시) \n  - 최근 1년간 수협은행 예적금 활동계좌 미보유 고객포함\n2. 마케팅전체동의 : 0.05%(신규시) \n3. 스마트폰뱅킹의 상품알리기 : 0.80%(만기시)",
       "maxLimit": 30000000,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "상상인저축은행",
+      "product": "뱅뱅뱅 회전정기예금",
+      "group": "저축은행",
+      "baseRate": 4.16,
+      "maxRate": 4.16,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": null,
       "disclosureMonth": "202612"
     }
   ],

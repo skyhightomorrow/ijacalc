@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T00:37:55.398Z",
+  "fetchedAt": "2026-12-25T00:30:39.335Z",
   "products": {
     "deposit_020000": [
       {
@@ -474,7 +474,7 @@
         "max_limit": 50000000,
         "dcls_strt_day": "20261221",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612230842",
+        "fin_co_subm_day": "202612241507",
         "options": [
           {
             "dcls_month": "202612",
@@ -483,8 +483,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "12",
-            "intr_rate": 3.18,
-            "intr_rate2": 3.38
+            "intr_rate": 3.16,
+            "intr_rate2": 3.36
           },
           {
             "dcls_month": "202612",
@@ -493,8 +493,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "24",
-            "intr_rate": 2.88,
-            "intr_rate2": 3.08
+            "intr_rate": 2.86,
+            "intr_rate2": 3.06
           },
           {
             "dcls_month": "202612",
@@ -503,8 +503,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "36",
-            "intr_rate": 2.64,
-            "intr_rate2": 2.84
+            "intr_rate": 2.63,
+            "intr_rate2": 2.83
           }
         ],
         "_kind": "deposit",
@@ -525,7 +525,7 @@
         "max_limit": null,
         "dcls_strt_day": "20261221",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612230841",
+        "fin_co_subm_day": "202612241508",
         "options": [
           {
             "dcls_month": "202612",
@@ -544,8 +544,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "3",
-            "intr_rate": 3.02,
-            "intr_rate2": 3.12
+            "intr_rate": 3.01,
+            "intr_rate2": 3.11
           },
           {
             "dcls_month": "202612",
@@ -554,8 +554,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "6",
-            "intr_rate": 3.13,
-            "intr_rate2": 3.23
+            "intr_rate": 3.11,
+            "intr_rate2": 3.21
           },
           {
             "dcls_month": "202612",
@@ -564,8 +564,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "12",
-            "intr_rate": 3.08,
-            "intr_rate2": 3.28
+            "intr_rate": 3.06,
+            "intr_rate2": 3.26
           },
           {
             "dcls_month": "202612",
@@ -574,8 +574,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "24",
-            "intr_rate": 2.78,
-            "intr_rate2": 2.98
+            "intr_rate": 2.76,
+            "intr_rate2": 2.96
           },
           {
             "dcls_month": "202612",
@@ -584,8 +584,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "36",
-            "intr_rate": 2.54,
-            "intr_rate2": 2.74
+            "intr_rate": 2.53,
+            "intr_rate2": 2.73
           }
         ],
         "_kind": "deposit",
@@ -606,7 +606,7 @@
         "max_limit": 100000000,
         "dcls_strt_day": "20261221",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612230841",
+        "fin_co_subm_day": "202612241508",
         "options": [
           {
             "dcls_month": "202612",
@@ -615,8 +615,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "12",
-            "intr_rate": 3.08,
-            "intr_rate2": 3.58
+            "intr_rate": 3.06,
+            "intr_rate2": 3.56
           }
         ],
         "_kind": "deposit",
@@ -1286,9 +1286,9 @@
         "join_member": "실명의 개인\n(개인사업자 제외)",
         "etc_note": "계좌 수 제한 없으며, 최소 1백만원 이상 납입한도 제한 없음",
         "max_limit": null,
-        "dcls_strt_day": "20261223",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612230901",
+        "fin_co_subm_day": "202612240857",
         "options": [
           {
             "dcls_month": "202612",
@@ -1297,8 +1297,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "6",
-            "intr_rate": 3.5,
-            "intr_rate2": 3.5
+            "intr_rate": 3.48,
+            "intr_rate2": 3.48
           },
           {
             "dcls_month": "202612",
@@ -1307,8 +1307,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "12",
-            "intr_rate": 3.39,
-            "intr_rate2": 3.39
+            "intr_rate": 3.38,
+            "intr_rate2": 3.38
           },
           {
             "dcls_month": "202612",
@@ -1317,8 +1317,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "24",
-            "intr_rate": 3.14,
-            "intr_rate2": 3.14
+            "intr_rate": 3.11,
+            "intr_rate2": 3.11
           },
           {
             "dcls_month": "202612",
@@ -1327,8 +1327,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "36",
-            "intr_rate": 2.99,
-            "intr_rate2": 2.99
+            "intr_rate": 3,
+            "intr_rate2": 3
           }
         ],
         "_kind": "deposit",
@@ -1347,9 +1347,9 @@
         "join_member": "실명의 개인\n(개인사업자 제외)",
         "etc_note": "계좌 수 제한 없으며, 최소 1백만원 이상 통합한도 3억원 이내 가입 가능",
         "max_limit": 300000000,
-        "dcls_strt_day": "20261223",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612230900",
+        "fin_co_subm_day": "202612240902",
         "options": [
           {
             "dcls_month": "202612",
@@ -1388,8 +1388,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "12",
-            "intr_rate": 3.48,
-            "intr_rate2": 3.48
+            "intr_rate": 3.49,
+            "intr_rate2": 3.49
           }
         ],
         "_kind": "deposit",
@@ -8033,9 +8033,9 @@
         "join_member": "제한없음",
         "etc_note": "* 하루만 맡겨도 기본금리 적용, 만기시에는 추가금리가 더해지는 정기예금\n*중도해지이율 : 기본금리\n*만기해지이율 : 기본금리+추가금리",
         "max_limit": null,
-        "dcls_strt_day": "20261221",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612211300",
+        "fin_co_subm_day": "202612240857",
         "options": [
           {
             "dcls_month": "202612",
@@ -8064,8 +8064,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "12",
-            "intr_rate": 2.65,
-            "intr_rate2": 4.15
+            "intr_rate": 2.6,
+            "intr_rate2": 4.1
           },
           {
             "dcls_month": "202612",
@@ -8074,8 +8074,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "24",
-            "intr_rate": 2.8,
-            "intr_rate2": 4.3
+            "intr_rate": 2.7,
+            "intr_rate2": 4.2
           }
         ],
         "_kind": "deposit",
@@ -8094,9 +8094,9 @@
         "join_member": "제한없음",
         "etc_note": "* 하루만 맡겨도 기본금리 적용, 만기시에는 추가금리가 더해지는 정기예금\n*중도해지이율 : 기본금리\n*만기해지이율 : 기본금리+추가금리",
         "max_limit": null,
-        "dcls_strt_day": "20261221",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612211300",
+        "fin_co_subm_day": "202612240857",
         "options": [
           {
             "dcls_month": "202612",
@@ -8125,8 +8125,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "12",
-            "intr_rate": 2.65,
-            "intr_rate2": 4.15
+            "intr_rate": 2.6,
+            "intr_rate2": 4.1
           },
           {
             "dcls_month": "202612",
@@ -8135,8 +8135,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "24",
-            "intr_rate": 2.8,
-            "intr_rate2": 4.3
+            "intr_rate": 2.7,
+            "intr_rate2": 4.2
           }
         ],
         "_kind": "deposit",
@@ -14179,9 +14179,9 @@
         "join_member": "개인 및 법인고객",
         "etc_note": ".",
         "max_limit": null,
-        "dcls_strt_day": "20261221",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612210807",
+        "fin_co_subm_day": "202612240833",
         "options": [
           {
             "dcls_month": "202612",
@@ -14210,8 +14210,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "6",
-            "intr_rate": 4.1,
-            "intr_rate2": 4.1
+            "intr_rate": 4.05,
+            "intr_rate2": 4.05
           },
           {
             "dcls_month": "202612",
@@ -14220,8 +14220,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "12",
-            "intr_rate": 4.1,
-            "intr_rate2": 4.1
+            "intr_rate": 4.05,
+            "intr_rate2": 4.05
           },
           {
             "dcls_month": "202612",
@@ -14260,8 +14260,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "6",
-            "intr_rate": 4.1,
-            "intr_rate2": 4.1
+            "intr_rate": 4.05,
+            "intr_rate2": 4.05
           },
           {
             "dcls_month": "202612",
@@ -14270,8 +14270,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "12",
-            "intr_rate": 4.1,
-            "intr_rate2": 4.1
+            "intr_rate": 4.05,
+            "intr_rate2": 4.05
           },
           {
             "dcls_month": "202612",
@@ -14300,9 +14300,9 @@
         "join_member": "개인고객",
         "etc_note": ".",
         "max_limit": null,
-        "dcls_strt_day": "20261221",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612210807",
+        "fin_co_subm_day": "202612240833",
         "options": [
           {
             "dcls_month": "202612",
@@ -14331,8 +14331,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "6",
-            "intr_rate": 4.2,
-            "intr_rate2": 4.2
+            "intr_rate": 4.05,
+            "intr_rate2": 4.05
           },
           {
             "dcls_month": "202612",
@@ -14341,8 +14341,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "12",
-            "intr_rate": 4.23,
-            "intr_rate2": 4.23
+            "intr_rate": 4.15,
+            "intr_rate2": 4.15
           },
           {
             "dcls_month": "202612",
@@ -14381,8 +14381,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "6",
-            "intr_rate": 4.2,
-            "intr_rate2": 4.2
+            "intr_rate": 4.05,
+            "intr_rate2": 4.05
           },
           {
             "dcls_month": "202612",
@@ -14391,8 +14391,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "12",
-            "intr_rate": 4.23,
-            "intr_rate2": 4.23
+            "intr_rate": 4.15,
+            "intr_rate2": 4.15
           },
           {
             "dcls_month": "202612",
@@ -20800,9 +20800,9 @@
         "join_member": "제한없음",
         "etc_note": "스마트폰 및 인터넷 전용가입",
         "max_limit": 1000000000,
-        "dcls_strt_day": "20261221",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612211300",
+        "fin_co_subm_day": "202612241040",
         "options": [
           {
             "dcls_month": "202612",
@@ -20841,8 +20841,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "12",
-            "intr_rate": 4.22,
-            "intr_rate2": 4.22
+            "intr_rate": 4.2,
+            "intr_rate2": 4.2
           },
           {
             "dcls_month": "202612",
@@ -20901,8 +20901,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "12",
-            "intr_rate": 4.22,
-            "intr_rate2": 4.22
+            "intr_rate": 4.2,
+            "intr_rate2": 4.2
           },
           {
             "dcls_month": "202612",
@@ -20941,9 +20941,9 @@
         "join_member": "제한없음",
         "etc_note": "없음",
         "max_limit": 1000000000,
-        "dcls_strt_day": "20261221",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612211300",
+        "fin_co_subm_day": "202612241040",
         "options": [
           {
             "dcls_month": "202612",
@@ -21082,9 +21082,9 @@
         "join_member": "제한없음",
         "etc_note": "없음",
         "max_limit": 1000000000,
-        "dcls_strt_day": "20261221",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612211300",
+        "fin_co_subm_day": "202612241040",
         "options": [
           {
             "dcls_month": "202612",
@@ -25715,7 +25715,7 @@
         "max_limit": null,
         "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612240823",
+        "fin_co_subm_day": "202612240924",
         "options": [
           {
             "dcls_month": "202612",
@@ -25754,8 +25754,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "12",
-            "intr_rate": 4.12,
-            "intr_rate2": 4.12
+            "intr_rate": 4.05,
+            "intr_rate2": 4.05
           },
           {
             "dcls_month": "202612",
@@ -25814,8 +25814,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "12",
-            "intr_rate": 4.12,
-            "intr_rate2": 4.12
+            "intr_rate": 4.05,
+            "intr_rate2": 4.05
           },
           {
             "dcls_month": "202612",
@@ -25856,7 +25856,7 @@
         "max_limit": null,
         "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612240823",
+        "fin_co_subm_day": "202612240924",
         "options": [
           {
             "dcls_month": "202612",
@@ -25895,8 +25895,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "12",
-            "intr_rate": 4.12,
-            "intr_rate2": 4.12
+            "intr_rate": 4.05,
+            "intr_rate2": 4.05
           },
           {
             "dcls_month": "202612",
@@ -25955,8 +25955,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "12",
-            "intr_rate": 4.12,
-            "intr_rate2": 4.12
+            "intr_rate": 4.05,
+            "intr_rate2": 4.05
           },
           {
             "dcls_month": "202612",
@@ -25997,7 +25997,7 @@
         "max_limit": null,
         "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612240823",
+        "fin_co_subm_day": "202612240924",
         "options": [
           {
             "dcls_month": "202612",
@@ -26036,8 +26036,8 @@
             "intr_rate_type": "S",
             "intr_rate_type_nm": "단리",
             "save_trm": "12",
-            "intr_rate": 4.12,
-            "intr_rate2": 4.12
+            "intr_rate": 4.05,
+            "intr_rate2": 4.05
           },
           {
             "dcls_month": "202612",
@@ -26096,8 +26096,8 @@
             "intr_rate_type": "M",
             "intr_rate_type_nm": "복리",
             "save_trm": "12",
-            "intr_rate": 4.12,
-            "intr_rate2": 4.12
+            "intr_rate": 4.05,
+            "intr_rate2": 4.05
           },
           {
             "dcls_month": "202612",
@@ -39196,9 +39196,9 @@
         "join_member": "개인",
         "etc_note": "가입기간 1개월 이상 6개월 이하(일 단위)\n\n초입금 및 매일 1천원이상  5만원이내(천원 단위)",
         "max_limit": 1550000,
-        "dcls_strt_day": "20261223",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612231055",
+        "fin_co_subm_day": "202612241111",
         "options": [
           {
             "dcls_month": "202612",
@@ -39253,9 +39253,9 @@
         "join_member": "만19세~만34세 개인 및 개인사업자",
         "etc_note": "초입금 및 매회 1만원 이상, 월 50만원 이내 자유적립\n\n급여이체 실적과 개인사업자 계좌 실적 우대금리는 중복 적용 불가\n\n * 급여입금실적 인정기준\n  - 가입기간 12개월 이하 : 3개월 이상 급여이체\n  - 가입기간 24개월 이하 : 12개월 이상 급여이체",
         "max_limit": 500000,
-        "dcls_strt_day": "20261223",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612231055",
+        "fin_co_subm_day": "202612241111",
         "options": [
           {
             "dcls_month": "202612",
@@ -39310,9 +39310,9 @@
         "join_member": "개인",
         "etc_note": "초입금5만원 이상 및 매회 1만원 이상, 매월50만원이내\n(단, 만기일 전 3개월 이내에는 이전 적립금 합계액을 초과하여 입금불가)\n\n※자세한 사항은 상품설명서 참조",
         "max_limit": 500000,
-        "dcls_strt_day": "20261223",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612231055",
+        "fin_co_subm_day": "202612241111",
         "options": [
           {
             "dcls_month": "202612",
@@ -39367,9 +39367,9 @@
         "join_member": "개인",
         "etc_note": "1.초입금1만원 이상 및 매회 1천원 이상, 매월50만원이내\n\n2. 고향사랑기부금 우대금리는 농협은행/농축협 영업점 또는 고향사랑e음 홈페이지를 통한 고향사랑기부금 납부실적이 확인되는 경우 제공\n\n3. 연간 판매액의 0.1% 공익기금 적립\n\n※자세한 사항은 상품설명서 참조",
         "max_limit": 500000,
-        "dcls_strt_day": "20261223",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612231055",
+        "fin_co_subm_day": "202612241111",
         "options": [
           {
             "dcls_month": "202612",
@@ -39424,9 +39424,9 @@
         "join_member": "만18세이상 개인",
         "etc_note": "초입금 및 매회 입금 1만원 이상 원 단위,  1인당 분기별 3백만원 이내 적립 가능\n(단,계약기간 3/4 경과 후 적립할 수 있는 금액은 이전 적립누계액의 1/2이내)",
         "max_limit": 3000000,
-        "dcls_strt_day": "20261223",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612231055",
+        "fin_co_subm_day": "202612241111",
         "options": [
           {
             "dcls_month": "202612",
@@ -39437,8 +39437,8 @@
             "rsrv_type": "F",
             "rsrv_type_nm": "자유적립식",
             "save_trm": "12",
-            "intr_rate": 3.49,
-            "intr_rate2": 4.29
+            "intr_rate": 3.48,
+            "intr_rate2": 4.28
           },
           {
             "dcls_month": "202612",
@@ -47658,9 +47658,9 @@
         "join_member": "개인 및 법인고객",
         "etc_note": ".",
         "max_limit": null,
-        "dcls_strt_day": "20261221",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612210807",
+        "fin_co_subm_day": "202612240833",
         "options": [
           {
             "dcls_month": "202612",
@@ -47727,9 +47727,9 @@
         "join_member": "개인 및 법인고객",
         "etc_note": ".",
         "max_limit": null,
-        "dcls_strt_day": "20261221",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612210807",
+        "fin_co_subm_day": "202612240833",
         "options": [
           {
             "dcls_month": "202612",
@@ -47796,9 +47796,9 @@
         "join_member": "미취학아동과 부모님이 함께 가입",
         "etc_note": ".",
         "max_limit": null,
-        "dcls_strt_day": "20261221",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612210807",
+        "fin_co_subm_day": "202612240833",
         "options": [
           {
             "dcls_month": "202612",
@@ -47865,9 +47865,9 @@
         "join_member": "개인",
         "etc_note": ".",
         "max_limit": null,
-        "dcls_strt_day": "20261221",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612210807",
+        "fin_co_subm_day": "202612240833",
         "options": [
           {
             "dcls_month": "202612",
@@ -51054,9 +51054,9 @@
         "join_member": "제한없음",
         "etc_note": "없음",
         "max_limit": null,
-        "dcls_strt_day": "20261221",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612211300",
+        "fin_co_subm_day": "202612241040",
         "options": [
           {
             "dcls_month": "202612",
@@ -51267,9 +51267,9 @@
         "join_member": "제한없음",
         "etc_note": "없음",
         "max_limit": null,
-        "dcls_strt_day": "20261221",
+        "dcls_strt_day": "20261224",
         "dcls_end_day": null,
-        "fin_co_subm_day": "202612211300",
+        "fin_co_subm_day": "202612241040",
         "options": [
           {
             "dcls_month": "202612",
