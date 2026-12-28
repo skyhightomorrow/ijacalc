@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-26T23:52:36.508Z",
-  "finlifeFetchedAt": "2026-12-26T23:52:25.305Z",
+  "builtAt": "2026-12-28T00:49:52.852Z",
+  "finlifeFetchedAt": "2026-12-28T00:47:09.529Z",
   "finlifeDisclosureMonth": "202612",
   "parking": [
     {
@@ -126,7 +126,7 @@
       "appIos": "1258016944",
       "group": "인터넷은행",
       "instant": true,
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-28",
       "needsVerify": false,
       "tiers": [
         {
@@ -281,7 +281,7 @@
       "appIos": "1178872627",
       "group": "인터넷은행",
       "instant": true,
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-28",
       "needsVerify": false,
       "tiers": [
         {
@@ -348,7 +348,7 @@
       "appIos": "839333328",
       "group": "인터넷은행",
       "instant": true,
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-28",
       "needsVerify": false,
       "tiers": [
         {
@@ -377,7 +377,7 @@
       "appIos": "839333328",
       "group": "인터넷은행",
       "instant": true,
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-28",
       "needsVerify": false,
       "tiers": [
         {
@@ -3213,19 +3213,6 @@
       "disclosureMonth": "202612"
     },
     {
-      "bank": "OK저축은행",
-      "product": "OK e-안심앱플러스정기예금6 (변동금리)",
-      "group": "저축은행",
-      "baseRate": 4.25,
-      "maxRate": 4.25,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": 10000000000,
-      "disclosureMonth": "202612"
-    },
-    {
       "bank": "조흥저축은행",
       "product": "e-정기예금",
       "group": "저축은행",
@@ -3304,42 +3291,42 @@
       "disclosureMonth": "202612"
     },
     {
-      "bank": "CK저축은행",
-      "product": "정기예금(인터넷,모바일,비대면)",
+      "bank": "머스트삼일저축은행",
+      "product": "e-정기예금",
       "group": "저축은행",
       "baseRate": 4.2,
       "maxRate": 4.2,
       "rateType": "단리",
       "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": 1000000000,
-      "disclosureMonth": "202612"
-    },
-    {
-      "bank": "청주저축은행",
-      "product": "E-정기예금",
-      "group": "저축은행",
-      "baseRate": 4.2,
-      "maxRate": 4.2,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
+      "joinWay": "인터넷",
       "specialCondition": "없음",
       "maxLimit": null,
       "disclosureMonth": "202612"
     },
     {
-      "bank": "대한저축은행",
-      "product": "정기예금(인터넷뱅킹)",
+      "bank": "머스트삼일저축은행",
+      "product": "비대면정기예금",
       "group": "저축은행",
       "baseRate": 4.2,
       "maxRate": 4.2,
       "rateType": "단리",
       "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
+      "joinWay": "스마트폰",
       "specialCondition": "없음",
       "maxLimit": null,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "OK저축은행",
+      "product": "OK e-안심앱플러스정기예금6 (변동금리)",
+      "group": "저축은행",
+      "baseRate": 4.2,
+      "maxRate": 4.2,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": 10000000000,
       "disclosureMonth": "202612"
     },
     {
@@ -3390,6 +3377,19 @@
       "rateType": "단리",
       "reserveType": null,
       "joinWay": "스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "상상인저축은행",
+      "product": "회전E-정기예금",
+      "group": "저축은행",
+      "baseRate": 4.16,
+      "maxRate": 4.16,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷,스마트폰",
       "specialCondition": "없음",
       "maxLimit": null,
       "disclosureMonth": "202612"
