@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-28T11:53:25.832Z",
-  "finlifeFetchedAt": "2026-12-28T11:53:17.182Z",
+  "builtAt": "2026-12-29T03:07:20.385Z",
+  "finlifeFetchedAt": "2026-12-29T03:07:13.252Z",
   "finlifeDisclosureMonth": "202612",
   "parking": [
     {
@@ -3330,32 +3330,6 @@
       "disclosureMonth": "202612"
     },
     {
-      "bank": "참저축은행",
-      "product": "e- 회전정기예금",
-      "group": "저축은행",
-      "baseRate": 4.18,
-      "maxRate": 4.18,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": null,
-      "disclosureMonth": "202612"
-    },
-    {
-      "bank": "참저축은행",
-      "product": "비대면 회전정기예금",
-      "group": "저축은행",
-      "baseRate": 4.18,
-      "maxRate": 4.18,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": 100000000,
-      "disclosureMonth": "202612"
-    },
-    {
       "bank": "수협은행",
       "product": "Sh첫만남우대예금",
       "group": "은행",
@@ -3369,27 +3343,53 @@
       "disclosureMonth": "202612"
     },
     {
-      "bank": "상상인저축은행",
-      "product": "뱅뱅뱅 회전정기예금",
-      "group": "저축은행",
-      "baseRate": 4.16,
-      "maxRate": 4.16,
+      "bank": "부산은행",
+      "product": "더(The) 레벨업 정기예금",
+      "group": "은행",
+      "baseRate": 2.65,
+      "maxRate": 4.15,
       "rateType": "단리",
       "reserveType": null,
       "joinWay": "스마트폰",
-      "specialCondition": "없음",
+      "specialCondition": "*우대이율(최대 1.50%p)\n가. 모바일뱅킹 금융정보 및 혜택알림 동의 우대이율 : 0.10%p\n나. 비대면 정기예금 재예치 우대이율  : 1.40%",
       "maxLimit": null,
       "disclosureMonth": "202612"
     },
     {
-      "bank": "상상인저축은행",
-      "product": "회전E-정기예금",
-      "group": "저축은행",
-      "baseRate": 4.16,
-      "maxRate": 4.16,
+      "bank": "제주은행",
+      "product": "J정기예금\n(만기지급식)",
+      "group": "은행",
+      "baseRate": 2,
+      "maxRate": 4.15,
       "rateType": "단리",
       "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
+      "joinWay": "영업점,인터넷,스마트폰",
+      "specialCondition": "- 아래의 우대요건 충족시 최고 0.5%p 추가 우대 \n①비대면 채널 가입시 0.3%제공(신규시제공)  \n(단, 이벤트시 디지털 채널에 고시한 우대금리를 추가 적용할 수 있음)\n②신규일로부터 만기달 제외한 계약기간의 1/2이상 매월 Jbank로그인 시 0.2%제공(만기시제공)",
+      "maxLimit": null,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "애큐온저축은행",
+      "product": "다시만난예금(모바일전용)",
+      "group": "저축은행",
+      "baseRate": 3.8,
+      "maxRate": 4.15,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "스마트폰",
+      "specialCondition": "최고우대금리 : 0.35%\n- 다시 거래하는 고객 우대(6개월 이상 정기예금 미보유 : 0.25%\n(고시금리 미포함)\n- 다시 거래하는 고객 우대(12개월 이상 정기예금 미보유 : 0.35%\n(고시금리 미포함)",
+      "maxLimit": 30000000,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "OSB저축은행",
+      "product": "정기예금",
+      "group": "저축은행",
+      "baseRate": 4.15,
+      "maxRate": 4.15,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "영업점",
       "specialCondition": "없음",
       "maxLimit": null,
       "disclosureMonth": "202612"
