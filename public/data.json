@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-29T03:07:20.385Z",
-  "finlifeFetchedAt": "2026-12-29T03:07:13.252Z",
+  "builtAt": "2026-12-30T01:27:21.060Z",
+  "finlifeFetchedAt": "2026-12-30T01:27:11.464Z",
   "finlifeDisclosureMonth": "202612",
   "parking": [
     {
@@ -3213,45 +3213,6 @@
       "disclosureMonth": "202612"
     },
     {
-      "bank": "조흥저축은행",
-      "product": "e-정기예금",
-      "group": "저축은행",
-      "baseRate": 4.22,
-      "maxRate": 4.22,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": null,
-      "disclosureMonth": "202612"
-    },
-    {
-      "bank": "평택저축은행",
-      "product": "+정기예금",
-      "group": "저축은행",
-      "baseRate": 4.21,
-      "maxRate": 4.21,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": 2000000000,
-      "disclosureMonth": "202612"
-    },
-    {
-      "bank": "평택저축은행",
-      "product": "+회전정기예금",
-      "group": "저축은행",
-      "baseRate": 4.21,
-      "maxRate": 4.21,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": 2000000000,
-      "disclosureMonth": "202612"
-    },
-    {
       "bank": "부산은행",
       "product": "더(The) 특판 정기예금",
       "group": "은행",
@@ -3288,32 +3249,6 @@
       "joinWay": "스마트폰",
       "specialCondition": "최고우대금리 : 0.4%\n- 당행 정기예금 첫거래 고객 우대 : 0.3%\n(고시금리 포함)\n- 개인(신용)정보 마케팅(SMS)동의 유지 : 0.1%\n(고시금리 미포함)",
       "maxLimit": 50000000,
-      "disclosureMonth": "202612"
-    },
-    {
-      "bank": "머스트삼일저축은행",
-      "product": "e-정기예금",
-      "group": "저축은행",
-      "baseRate": 4.2,
-      "maxRate": 4.2,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "인터넷",
-      "specialCondition": "없음",
-      "maxLimit": null,
-      "disclosureMonth": "202612"
-    },
-    {
-      "bank": "머스트삼일저축은행",
-      "product": "비대면정기예금",
-      "group": "저축은행",
-      "baseRate": 4.2,
-      "maxRate": 4.2,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": null,
       "disclosureMonth": "202612"
     },
     {
@@ -3392,6 +3327,71 @@
       "joinWay": "영업점",
       "specialCondition": "없음",
       "maxLimit": null,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "OSB저축은행",
+      "product": "인터넷정기예금",
+      "group": "저축은행",
+      "baseRate": 4.15,
+      "maxRate": 4.15,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷,스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "모아저축은행",
+      "product": "생일축하 회전 정기예금",
+      "group": "저축은행",
+      "baseRate": 4.15,
+      "maxRate": 4.15,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "영업점",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "유니온저축은행",
+      "product": "e-정기예금",
+      "group": "저축은행",
+      "baseRate": 4.15,
+      "maxRate": 4.15,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷,스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "참저축은행",
+      "product": "e- 회전정기예금",
+      "group": "저축은행",
+      "baseRate": 4.15,
+      "maxRate": 4.15,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "인터넷,스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": null,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "참저축은행",
+      "product": "비대면 회전정기예금",
+      "group": "저축은행",
+      "baseRate": 4.15,
+      "maxRate": 4.15,
+      "rateType": "단리",
+      "reserveType": null,
+      "joinWay": "스마트폰",
+      "specialCondition": "없음",
+      "maxLimit": 100000000,
       "disclosureMonth": "202612"
     }
   ],
