@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-30T01:27:21.060Z",
-  "finlifeFetchedAt": "2026-12-30T01:27:11.464Z",
+  "builtAt": "2026-12-31T01:12:02.044Z",
+  "finlifeFetchedAt": "2026-12-31T01:11:52.279Z",
   "finlifeDisclosureMonth": "202612",
   "parking": [
     {
@@ -3252,19 +3252,6 @@
       "disclosureMonth": "202612"
     },
     {
-      "bank": "OK저축은행",
-      "product": "OK e-안심앱플러스정기예금6 (변동금리)",
-      "group": "저축은행",
-      "baseRate": 4.2,
-      "maxRate": 4.2,
-      "rateType": "단리",
-      "reserveType": null,
-      "joinWay": "스마트폰",
-      "specialCondition": "없음",
-      "maxLimit": 10000000000,
-      "disclosureMonth": "202612"
-    },
-    {
       "bank": "수협은행",
       "product": "Sh첫만남우대예금",
       "group": "은행",
@@ -3356,42 +3343,55 @@
       "disclosureMonth": "202612"
     },
     {
-      "bank": "유니온저축은행",
-      "product": "e-정기예금",
+      "bank": "동원제일저축은행",
+      "product": "회전정기예금 (변동금리)",
       "group": "저축은행",
       "baseRate": 4.15,
       "maxRate": 4.15,
       "rateType": "단리",
       "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
+      "joinWay": "영업점",
       "specialCondition": "없음",
       "maxLimit": null,
       "disclosureMonth": "202612"
     },
     {
-      "bank": "참저축은행",
-      "product": "e- 회전정기예금",
+      "bank": "동원제일저축은행",
+      "product": "정기예금",
       "group": "저축은행",
-      "baseRate": 4.15,
-      "maxRate": 4.15,
+      "baseRate": 4.14,
+      "maxRate": 4.14,
       "rateType": "단리",
       "reserveType": null,
-      "joinWay": "인터넷,스마트폰",
+      "joinWay": "영업점",
       "specialCondition": "없음",
       "maxLimit": null,
       "disclosureMonth": "202612"
     },
     {
-      "bank": "참저축은행",
-      "product": "비대면 회전정기예금",
+      "bank": "평택저축은행",
+      "product": "정기예금-창구",
       "group": "저축은행",
-      "baseRate": 4.15,
-      "maxRate": 4.15,
-      "rateType": "단리",
+      "baseRate": 4.13,
+      "maxRate": 4.13,
+      "rateType": "복리",
       "reserveType": null,
-      "joinWay": "스마트폰",
+      "joinWay": "영업점",
       "specialCondition": "없음",
-      "maxLimit": 100000000,
+      "maxLimit": null,
+      "disclosureMonth": "202612"
+    },
+    {
+      "bank": "평택저축은행",
+      "product": "정기예금-인터넷",
+      "group": "저축은행",
+      "baseRate": 4.13,
+      "maxRate": 4.13,
+      "rateType": "복리",
+      "reserveType": null,
+      "joinWay": "인터넷",
+      "specialCondition": "없음",
+      "maxLimit": null,
       "disclosureMonth": "202612"
     }
   ],
